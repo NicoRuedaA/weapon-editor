@@ -1,0 +1,116 @@
+{
+ "cod": "LX04",
+ "nombre": "Cierzo V · Rifle de precisión",
+ "clase": "energía",
+ "pais": "España",
+ "anios": "Actualidad ficticia",
+ "quien_la_lleva": "Personal de la empresa ficticia Óptica del Jalón",
+ "largo_mm": 1150,
+ "alto_mm": 304,
+ "ancho_mm": 86,
+ "peso_g": 6240,
+ "rasgos": [
+  "La silueta se estira en un tubo delantero largo, con dos collares y un remate cilíndrico algo más ancho",
+  "El visor de campana grande y torretas estriadas domina la parte alta",
+  "Detrás, la carrillera acolchada flota sobre una culata de marco abierto con cantonera gruesa",
+  "Bajo el guardamanos se distinguen las patas recogidas del bípode",
+  "La placa gris oliva lleva tornillos negros, una ventana ámbar y arañazos finos de transporte",
+  "Un cable ocre pasa bajo la placa hasta el disipador de aletas oscuras",
+  "El puño muestra polímero pulido y el centro del frontal brilla en blanco frío."
+ ],
+ "materiales": [
+  "Aluminio gris oliva",
+  "polímero negro gastado",
+  "acero satinado",
+  "goma"
+ ],
+ "movil": [
+  "Gatillo, carrillera, cantonera, bípode, ruedas y tapas del visor",
+  "Franja ámbar lateral y origen del haz en el disco blanco frontal"
+ ],
+ "agarre": "Derecha en el puño, izquierda bajo la delantera, hombro en cantonera, ojo tras ocular y apoyo en bípode",
+ "triangulos_totales": {
+  "2": 3936,
+  "1": 12556,
+  "0": 50112
+ },
+ "moviles": [
+  "gatillo",
+  "cantonera",
+  "carrillera",
+  "tapa_ocular",
+  "tapa_objetivo",
+  "rueda_superior",
+  "rueda_lateral",
+  "bípode",
+  "pata_izquierda",
+  "pata_derecha"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "boca",
+  "salida_haz",
+  "ojo",
+  "culata",
+  "hombro",
+  "apoyo_bipode"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 85.941,
+  "alto": 304.99,
+  "largo": 1149.913
+ },
+ "pivotes_mm": {
+  "gatillo": [
+   0.0,
+   71.0,
+   63.0
+  ],
+  "cantonera": [
+   0.0,
+   76.0,
+   -357.0
+  ],
+  "carrillera": [
+   0.0,
+   118.0,
+   -243.0
+  ],
+  "tapa_ocular": [
+   0.0,
+   201.0,
+   -181.0
+  ],
+  "tapa_objetivo": [
+   0.0,
+   214.0,
+   271.0
+  ],
+  "rueda_superior": [
+   0.0,
+   206.0,
+   84.0
+  ],
+  "rueda_lateral": [
+   -25.0,
+   181.0,
+   84.0
+  ],
+  "bípode": [
+   0.0,
+   32.0,
+   379.0
+  ],
+  "pata_izquierda": [
+   30.0,
+   32.0,
+   377.0
+  ],
+  "pata_derecha": [
+   -30.0,
+   32.0,
+   377.0
+  ]
+ }
+}

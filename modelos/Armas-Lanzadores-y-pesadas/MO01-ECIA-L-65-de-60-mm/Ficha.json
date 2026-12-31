@@ -1,0 +1,83 @@
+{
+ "cod": "MO01",
+ "nombre": "ECIA L-65 de 60 mm",
+ "clase": "mortero",
+ "pais": "España",
+ "anios": "Década de 1960",
+ "quien_la_lleva": "Almacén del Ejército de Tierra",
+ "largo_mm": 650,
+ "peso_g": 12000,
+ "rasgos": [
+  "Tubo corto de pared lisa",
+  "Abrazadera alta y bípode fino",
+  "Placa pequeña con nervios",
+  "Peso provisional de la variante ligera entre los dos publicados"
+ ],
+ "materiales": [
+  "Metal verde oliva",
+  "Acero visto en los pies",
+  "Pintura rozada en la abrazadera"
+ ],
+ "movil": [
+  "Bípode articulado y correa oscilante"
+ ],
+ "agarre": "Manos en el tubo y el travesaño, placa y patas al suelo",
+ "triangulos_totales": {
+  "2": 3542,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "rueda_lateral",
+  "bípode",
+  "pata_1",
+  "pata_2",
+  "pata_3",
+  "rueda_elevación"
+ ],
+ "anclas": [
+  "suelo",
+  "boca",
+  "fuerte",
+  "apoyo",
+  "ojo",
+  "culata"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 428.49,
+  "alto": 556.102,
+  "largo": 1016.977
+ },
+ "pivotes_mm": {
+  "rueda_lateral": [
+   -116.0,
+   340.0,
+   386.0
+  ],
+  "bípode": [
+   0.0,
+   335.0,
+   386.0
+  ],
+  "pata_1": [
+   -29.0,
+   226.0,
+   437.0
+  ],
+  "pata_2": [
+   -16.0,
+   228.0,
+   475.0
+  ],
+  "pata_3": [
+   12.0,
+   226.0,
+   446.0
+  ],
+  "rueda_elevación": [
+   -4.0,
+   235.0,
+   483.0
+  ]
+ }
+}

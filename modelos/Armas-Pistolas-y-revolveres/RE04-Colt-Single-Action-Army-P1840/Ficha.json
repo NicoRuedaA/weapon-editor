@@ -1,0 +1,51 @@
+{
+ "cod": "RE04",
+ "nombre": "Colt Single Action Army P1840",
+ "clase": "revolver",
+ "pais": "Estados Unidos",
+ "anios": "1873 (familia)",
+ "quien_la_lleva": "Coleccionistas de armas del Oeste",
+ "largo_mm": 260.35,
+ "alto_mm": 139.7,
+ "ancho_mm": 40.64,
+ "peso_g": 1049,
+ "rasgos": [
+  "Guardamonte pequeño separado del tambor",
+  "Empuñadura curva ensanchada abajo",
+  "Martillo alto y arqueado",
+  "Punto de mira de media luna",
+  "Tubo desplazado bajo el lado derecho del cañón"
+ ],
+ "materiales": [
+  "Acero pavonado",
+  "acero jaspeado",
+  "Nogal barnizado"
+ ],
+ "triangulos_totales": {
+  "2": 3200,
+  "1": 10500,
+  "0": 48000
+ },
+ "moviles": [
+  "gatillo",
+  "martillo",
+  "cerrojo",
+  "grúa",
+  "pieza_cargador"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 40.636,
+  "alto": 140.447,
+  "largo": 261.228
+ }
+}

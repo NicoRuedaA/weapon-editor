@@ -1,0 +1,49 @@
+{
+ "cod": "ES02",
+ "nombre": "Benelli M4 Super 90 (culata extensible abierta)",
+ "clase": "escopeta",
+ "pais": "Italia",
+ "anios": "Desde 1999",
+ "quien_la_lleva": "Equipo policial de intervención en la ficción",
+ "largo_mm": 1010,
+ "peso_g": 3820,
+ "rasgos": [
+  "Culata de un brazo con carrillera alta",
+  "Pistolete separado",
+  "Guardamanos negro en dos mitades",
+  "Alza de anillo entre aletas",
+  "Carril corto encima del cajón"
+ ],
+ "materiales": [
+  "Aluminio anodizado",
+  "Acero mate",
+  "Polímero negro",
+  "Goma"
+ ],
+ "triangulos_totales": {
+  "2": 4300,
+  "1": 12700,
+  "0": 48000
+ },
+ "moviles": [
+  "culata",
+  "gatillo",
+  "cerrojo",
+  "seguro"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 58.782,
+  "alto": 203.721,
+  "largo": 1011.344
+ }
+}

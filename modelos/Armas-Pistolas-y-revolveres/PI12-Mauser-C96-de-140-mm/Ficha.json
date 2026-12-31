@@ -1,0 +1,49 @@
+{
+ "cod": "PI12",
+ "nombre": "Mauser C96 de 140 mm",
+ "clase": "pistola",
+ "pais": "Alemania",
+ "anios": "1896–1937 (familia)",
+ "quien_la_lleva": "Colección histórica de la Guerra Civil española",
+ "largo_mm": 312,
+ "peso_g": 1130,
+ "rasgos": [
+  "Cañón largo y fino",
+  "Depósito rectangular delante del gatillo",
+  "Empuñadura redondeada de madera",
+  "Surcos transversales en las cachas",
+  "Alza larga sobre el cuerpo"
+ ],
+ "materiales": [
+  "Acero pavonado",
+  "nogal estriado"
+ ],
+ "triangulos_totales": {
+  "2": 3200,
+  "1": 10500,
+  "0": 48000
+ },
+ "moviles": [
+  "corredera",
+  "gatillo",
+  "martillo",
+  "palanca",
+  "pieza_cargador",
+  "alza"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 39.417,
+  "alto": 160.303,
+  "largo": 312.741
+ }
+}

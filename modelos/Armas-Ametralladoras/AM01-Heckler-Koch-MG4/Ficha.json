@@ -1,0 +1,97 @@
+{
+ "cod": "AM01",
+ "nombre": "Heckler & Koch MG4",
+ "clase": "ametralladora",
+ "pais": "Alemania",
+ "anios": "2001",
+ "quien_la_lleva": "Ejército de Tierra, con la MG4 E-ET como referencia de dotación",
+ "largo_mm": 1030,
+ "alto_mm": 250,
+ "ancho_mm": 90,
+ "peso_g": 8150,
+ "rasgos": [
+  "Culata abierta de contorno triangular",
+  "Asa de transporte sobre la parte delantera",
+  "Carril encima de la tapa superior",
+  "Bípode recogido bajo el guardamanos",
+  "Caja de cinta suspendida por debajo"
+ ],
+ "materiales": [
+  "acero fosfatado",
+  "polímero negro",
+  "aluminio anodizado"
+ ],
+ "triangulos_totales": {
+  "2": 3524,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "culata",
+  "cerrojo",
+  "tapa",
+  "seguro",
+  "gatillo",
+  "pieza_cargador",
+  "asa_transporte",
+  "bípode_plegado"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa",
+  "apoyo_bipode"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 240.618,
+  "alto": 339.762,
+  "largo": 1030.434
+ },
+ "pivotes_mm": {
+  "culata": [
+   23.0,
+   97.0,
+   -101.0
+  ],
+  "cerrojo": [
+   -29.0,
+   92.0,
+   102.0
+  ],
+  "tapa": [
+   0.0,
+   137.0,
+   221.0
+  ],
+  "seguro": [
+   0.0,
+   54.0,
+   4.0
+  ],
+  "gatillo": [
+   0.0,
+   46.0,
+   51.0
+  ],
+  "pieza_cargador": [
+   0.0,
+   69.0,
+   163.0
+  ],
+  "asa_transporte": [
+   0.0,
+   126.0,
+   288.0
+  ],
+  "bípode_plegado": [
+   0.0,
+   48.0,
+   484.0
+  ]
+ }
+}

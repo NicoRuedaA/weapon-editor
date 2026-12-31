@@ -1,0 +1,203 @@
+{
+ "cod": "BA10",
+ "nombre": "Cadena con candado",
+ "clase": "banda",
+ "pais": "España",
+ "anios": "Actualidad",
+ "quien_la_lleva": "Maite la Bici, mensajera del barrio",
+ "largo_mm": 850,
+ "alto_mm": 65,
+ "ancho_mm": 28,
+ "peso_g": 1050,
+ "rasgos": [
+  "Eslabones ovalados alternos y candado rectangular de esquinas romas en un extremo",
+  "Óxido en los contactos, cinta verde sucia en el extremo libre y pintura desconchada del antiguo aparcabicis en el candado.",
+  "Conjunto extendido en plano, incluido el candado.",
+  "Cotas y peso estimados para el juego. La referencia solo orienta la forma."
+ ],
+ "materiales": [
+  "Acero galvanizado mate",
+  "Candado de latón con arco cromado",
+  "Cinta verde de vinilo"
+ ],
+ "movil": [
+  "Eslabones articulados individualmente",
+  "Candado cerrado con balanceo independiente en el último eslabón"
+ ],
+ "agarre": "Derecha en el tramo encintado, izquierda libre o bajo la cadena recogida",
+ "triangulos_totales": {
+  "2": 3600,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "eslabon_00",
+  "eslabon_01",
+  "eslabon_02",
+  "eslabon_03",
+  "eslabon_04",
+  "eslabon_05",
+  "eslabon_06",
+  "eslabon_07",
+  "eslabon_08",
+  "eslabon_09",
+  "eslabon_10",
+  "eslabon_11",
+  "eslabon_12",
+  "eslabon_13",
+  "eslabon_14",
+  "eslabon_15",
+  "eslabon_16",
+  "eslabon_17",
+  "eslabon_18",
+  "eslabon_19",
+  "eslabon_20",
+  "eslabon_21",
+  "eslabon_22",
+  "eslabon_23",
+  "eslabon_24",
+  "candado"
+ ],
+ "anclas": [
+  "fuerte",
+  "punta",
+  "articulacion"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 30.801,
+  "alto": 65.0,
+  "largo": 849.94
+ },
+ "pivotes_mm": {
+  "eslabon_00": [
+   0.0,
+   0.0,
+   -23.0
+  ],
+  "eslabon_01": [
+   0.0,
+   0.0,
+   7.25
+  ],
+  "eslabon_02": [
+   0.0,
+   0.0,
+   37.5
+  ],
+  "eslabon_03": [
+   0.0,
+   0.0,
+   67.75
+  ],
+  "eslabon_04": [
+   0.0,
+   0.0,
+   98.0
+  ],
+  "eslabon_05": [
+   0.0,
+   0.0,
+   128.25
+  ],
+  "eslabon_06": [
+   0.0,
+   0.0,
+   158.5
+  ],
+  "eslabon_07": [
+   0.0,
+   0.0,
+   188.75
+  ],
+  "eslabon_08": [
+   0.0,
+   0.0,
+   219.0
+  ],
+  "eslabon_09": [
+   0.0,
+   0.0,
+   249.25
+  ],
+  "eslabon_10": [
+   0.0,
+   0.0,
+   279.5
+  ],
+  "eslabon_11": [
+   0.0,
+   0.0,
+   309.75
+  ],
+  "eslabon_12": [
+   0.0,
+   0.0,
+   340.0
+  ],
+  "eslabon_13": [
+   0.0,
+   0.0,
+   370.25
+  ],
+  "eslabon_14": [
+   0.0,
+   0.0,
+   400.5
+  ],
+  "eslabon_15": [
+   0.0,
+   0.0,
+   430.75
+  ],
+  "eslabon_16": [
+   0.0,
+   0.0,
+   461.0
+  ],
+  "eslabon_17": [
+   0.0,
+   0.0,
+   491.25
+  ],
+  "eslabon_18": [
+   0.0,
+   0.0,
+   521.5
+  ],
+  "eslabon_19": [
+   0.0,
+   0.0,
+   551.75
+  ],
+  "eslabon_20": [
+   0.0,
+   0.0,
+   582.0
+  ],
+  "eslabon_21": [
+   0.0,
+   0.0,
+   612.25
+  ],
+  "eslabon_22": [
+   0.0,
+   0.0,
+   642.5
+  ],
+  "eslabon_23": [
+   0.0,
+   0.0,
+   672.75
+  ],
+  "eslabon_24": [
+   0.0,
+   0.0,
+   703.0
+  ],
+  "candado": [
+   0.0,
+   0.0,
+   713.0
+  ]
+ }
+}

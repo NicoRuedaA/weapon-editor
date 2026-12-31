@@ -1,0 +1,138 @@
+{
+ "cod": "PR14",
+ "nombre": "Heckler & Koch G28",
+ "clase": "precision",
+ "pais": "Alemania",
+ "anios": "Década de 2010",
+ "quien_la_lleva": "Ejército de Tierra español, operaciones especiales",
+ "largo_mm": 1082,
+ "alto_mm": 340,
+ "ancho_mm": 78,
+ "peso_g": 7700,
+ "rasgos": [
+  "Caja bronce",
+  "Carrillera elevada",
+  "Visor con torretas",
+  "Mira auxiliar superior",
+  "Bípode recogido"
+ ],
+ "materiales": [
+  "Metal marrón arena",
+  "polímero tostado",
+  "goma oscura"
+ ],
+ "movil": [
+  "Palanca del cerrojo, cargador, culata telescópica, carrillera y bípode",
+  "Tapas y ruedas del visor"
+ ],
+ "agarre": "Derecha en pistolete e izquierda en puño delantero. Hombro en cantonera y ojo tras el ocular. Apoyo en bípode",
+ "triangulos_totales": {
+  "2": 3331,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "culata",
+  "carrillera",
+  "cerrojo",
+  "tapa",
+  "seguro",
+  "gatillo",
+  "pieza_cargador",
+  "bípode",
+  "pata_izquierda",
+  "pata_derecha",
+  "rueda_superior",
+  "rueda_lateral",
+  "tapa_objetivo",
+  "tapa_ocular"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "hombro",
+  "culata",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa",
+  "ojo"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 111.315,
+  "alto": 362.72,
+  "largo": 1081.292
+ },
+ "pivotes_mm": {
+  "culata": [
+   0.0,
+   125.0,
+   -94.0
+  ],
+  "carrillera": [
+   0.0,
+   152.0,
+   -252.0
+  ],
+  "cerrojo": [
+   0.0,
+   130.0,
+   141.0
+  ],
+  "tapa": [
+   -23.0,
+   114.0,
+   157.0
+  ],
+  "seguro": [
+   23.0,
+   82.0,
+   17.0
+  ],
+  "gatillo": [
+   0.0,
+   62.0,
+   65.0
+  ],
+  "pieza_cargador": [
+   0.0,
+   44.0,
+   170.0
+  ],
+  "bípode": [
+   0.0,
+   74.0,
+   443.0
+  ],
+  "pata_izquierda": [
+   32.0,
+   50.0,
+   445.0
+  ],
+  "pata_derecha": [
+   -32.0,
+   50.0,
+   445.0
+  ],
+  "rueda_superior": [
+   0.0,
+   237.0,
+   165.0
+  ],
+  "rueda_lateral": [
+   -29.0,
+   208.0,
+   165.0
+  ],
+  "tapa_objetivo": [
+   0.0,
+   243.0,
+   388.0
+  ],
+  "tapa_ocular": [
+   0.0,
+   239.0,
+   -62.0
+  ]
+ }
+}

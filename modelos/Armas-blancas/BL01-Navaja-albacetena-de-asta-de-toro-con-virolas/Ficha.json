@@ -1,0 +1,37 @@
+{
+ "cod": "BL01",
+ "nombre": "Navaja albaceteña de asta de toro con virolas",
+ "clase": "blanca",
+ "pais": "España",
+ "quien_la_lleva": "Vecinos y coleccionistas de cuchillería tradicional",
+ "largo_mm": 175,
+ "rasgos": [
+  "Hoja curva con canal lateral",
+  "Virolas de acero y aros estrechos",
+  "Cachas jaspeadas",
+  "Mango curvado hacia el talón",
+  "Palanquilla sobre el lomo"
+ ],
+ "materiales": [
+  "Acero inoxidable satinado",
+  "Asta de toro"
+ ],
+ "triangulos_totales": {
+  "2": 4300,
+  "1": 12698,
+  "0": 42568
+ },
+ "moviles": [
+  "hoja"
+ ],
+ "anclas": [
+  "fuerte",
+  "pivote",
+  "punta"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 10.529,
+  "alto": 11.566,
+  "largo": 175.0
+ }
+}

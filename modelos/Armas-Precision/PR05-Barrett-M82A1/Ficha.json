@@ -1,0 +1,116 @@
+{
+ "cod": "PR05",
+ "nombre": "Barrett M82A1",
+ "clase": "precision",
+ "pais": "Estados Unidos",
+ "anios": "1986",
+ "quien_la_lleva": "Colección militar",
+ "largo_mm": 1448,
+ "peso_g": 14800,
+ "rasgos": [
+  "Caja semiautomática muy larga con hileras de ventanas ovaladas",
+  "Freno de boca ancho en punta de flecha, asa abatible y visor Leupold Mark 4 de campana grande"
+ ],
+ "materiales": [
+  "Acero negro satinado",
+  "goma estriada",
+  "polímero negro"
+ ],
+ "movil": [
+  "Maneta del cerrojo, cargador, asa y bípode articulado",
+  "Tapas y ruedas del visor"
+ ],
+ "agarre": "Derecha en pistolete e izquierda en guardamanos perforado. Hombro en cantonera y ojo tras el ocular. Apoyo en bípode",
+ "triangulos_totales": {
+  "2": 3384,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "cerrojo",
+  "gatillo",
+  "pieza_cargador",
+  "asa",
+  "bípode",
+  "pata_izquierda",
+  "pata_derecha",
+  "tapa_ocular",
+  "tapa_objetivo",
+  "rueda_superior",
+  "rueda_lateral"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "hombro",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa",
+  "apoyo_bipode",
+  "ojo"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 311.0,
+  "alto": 443.719,
+  "largo": 1447.985
+ },
+ "pivotes_mm": {
+  "cerrojo": [
+   -34.0,
+   124.0,
+   265.0
+  ],
+  "gatillo": [
+   0.0,
+   58.0,
+   63.0
+  ],
+  "pieza_cargador": [
+   0.0,
+   75.0,
+   181.0
+  ],
+  "asa": [
+   22.0,
+   161.0,
+   420.0
+  ],
+  "bípode": [
+   0.0,
+   86.0,
+   539.0
+  ],
+  "pata_izquierda": [
+   34.0,
+   68.0,
+   539.0
+  ],
+  "pata_derecha": [
+   -34.0,
+   68.0,
+   539.0
+  ],
+  "tapa_ocular": [
+   0.0,
+   239.0,
+   39.0
+  ],
+  "tapa_objetivo": [
+   0.0,
+   252.0,
+   386.0
+  ],
+  "rueda_superior": [
+   0.0,
+   240.0,
+   193.0
+  ],
+  "rueda_lateral": [
+   -23.0,
+   217.0,
+   193.0
+  ]
+ }
+}

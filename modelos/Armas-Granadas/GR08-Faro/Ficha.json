@@ -1,0 +1,40 @@
+{
+ "cod": "GR08",
+ "nombre": "Faro (diseño propio)",
+ "clase": "granada",
+ "pais": "Ficticio",
+ "anios": "Actualidad ficticia",
+ "quien_la_lleva": "Unidad de intervención",
+ "alto_mm": 133,
+ "ancho_mm": 44,
+ "peso_g": 370,
+ "rasgos": [
+  "Cilindro estrecho con grandes ventanas circulares",
+  "Extremos hexagonales salientes",
+  "Palanca larga y dos anillas",
+  "Ancho referido al cilindro"
+ ],
+ "materiales": [
+  "Metal oscuro con cantos plateados por el roce",
+  "Acero satinado"
+ ],
+ "movil": [
+  "Anillas independientes y palanca móvil"
+ ],
+ "agarre": "Una mano sobre el tramo central, sin apoyo",
+ "inspiracion": "M84 aturdidora",
+ "triangulos_totales": {
+  "2": 1460,
+  "1": 3810,
+  "0": 9460
+ },
+ "moviles": [
+  "palanca",
+  "anilla",
+  "anilla_auxiliar"
+ ],
+ "anclas": [
+  "fuerte",
+  "base"
+ ]
+}

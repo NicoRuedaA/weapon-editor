@@ -1,0 +1,76 @@
+{
+ "cod": "SF06",
+ "nombre": "Škorpion vz. 61",
+ "clase": "subfusil",
+ "pais": "Checoslovaquia",
+ "anios": "1961–1979",
+ "quien_la_lleva": "Banda de ficción con material del este de Europa",
+ "largo_mm": 517,
+ "ancho_mm": 43,
+ "peso_g": 1300,
+ "rasgos": [
+  "Culata de alambre con extremo en bucle",
+  "Cargador curvo por delante del guardamonte",
+  "Empuñadura de madera abombada",
+  "Botón redondo a cada lado",
+  "Cañón corto de punta escalonada"
+ ],
+ "materiales": [
+  "acero pavonado",
+  "madera barnizada"
+ ],
+ "triangulos_totales": {
+  "2": 3588,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "cerrojo",
+  "gatillo",
+  "seguro",
+  "pieza_cargador",
+  "culata"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 43.776,
+  "alto": 166.675,
+  "largo": 270.574
+ },
+ "pivotes_mm": {
+  "cerrojo": [
+   0.0,
+   86.03,
+   157.96
+  ],
+  "gatillo": [
+   0.0,
+   42.33,
+   42.33
+  ],
+  "seguro": [
+   0.0,
+   60.86,
+   14.66
+  ],
+  "pieza_cargador": [
+   0.0,
+   46.48,
+   96.82
+  ],
+  "culata": [
+   0.0,
+   77.74,
+   -26.56
+  ]
+ }
+}

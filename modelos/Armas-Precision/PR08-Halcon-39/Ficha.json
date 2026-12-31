@@ -1,0 +1,88 @@
+{
+ "cod": "PR08",
+ "nombre": "Halcón 39",
+ "clase": "precision",
+ "pais": "Alemania",
+ "anios": "Segunda Guerra Mundial",
+ "quien_la_lleva": "Coleccionista",
+ "largo_mm": 1110,
+ "peso_g": 3700,
+ "rasgos": [
+  "Culata laminada con disco",
+  "Paso de correa",
+  "Palanca acodada",
+  "Abrazadera delantera calada",
+  "Visor estrecho de anillas altas"
+ ],
+ "materiales": [
+  "Madera laminada de capas finas",
+  "acero ennegrecido"
+ ],
+ "movil": [
+  "Cerrojo acodado, seguro, gatillo y tapa inferior",
+  "Ruedas del visor sin tapas de lente"
+ ],
+ "agarre": "Derecha en garganta curva e izquierda en fuste bajo el alza. Hombro en cantonera y ojo tras el ocular. Apoyo en la mano delantera",
+ "diseno_propio": true,
+ "triangulos_totales": {
+  "2": 3591,
+  "1": 11500,
+  "0": 47998
+ },
+ "moviles": [
+  "cerrojo",
+  "seguro",
+  "gatillo",
+  "pieza_cargador",
+  "rueda_superior",
+  "rueda_lateral"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "hombro",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa",
+  "ojo"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 89.99,
+  "alto": 197.948,
+  "largo": 1110.0
+ },
+ "pivotes_mm": {
+  "cerrojo": [
+   0.0,
+   33.0,
+   75.0
+  ],
+  "seguro": [
+   0.0,
+   34.0,
+   46.0
+  ],
+  "gatillo": [
+   0.0,
+   -21.0,
+   83.0
+  ],
+  "pieza_cargador": [
+   0.0,
+   -21.0,
+   221.0
+  ],
+  "rueda_superior": [
+   0.0,
+   97.0,
+   155.0
+  ],
+  "rueda_lateral": [
+   -18.0,
+   79.0,
+   155.0
+  ]
+ }
+}

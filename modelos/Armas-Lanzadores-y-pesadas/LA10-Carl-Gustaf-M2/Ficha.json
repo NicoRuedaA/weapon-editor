@@ -1,0 +1,92 @@
+{
+ "cod": "LA10",
+ "nombre": "Carl Gustaf M2",
+ "clase": "lanzador",
+ "pais": "Suecia",
+ "anios": "1964",
+ "quien_la_lleva": "Colección del cuartel",
+ "largo_mm": 1130,
+ "peso_g": 14200,
+ "rasgos": [
+  "Boca trasera acampanada con bisagra lateral",
+  "Visor tubular desplazado",
+  "Dos puños y pequeño apoyo doble inferior"
+ ],
+ "materiales": [
+  "Acero verde oscuro con aristas bruñidas",
+  "Goma negra",
+  "Cristal azulado"
+ ],
+ "movil": [
+  "Campana basculante, apoyo doble plegable y correa"
+ ],
+ "agarre": "Derecha en el puño trasero, izquierda en el anterior y cuerpo al hombro",
+ "triangulos_totales": {
+  "2": 3454,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "campana",
+  "cerrojo",
+  "apoyo_abatible",
+  "gatillo",
+  "seguro",
+  "rueda_superior",
+  "rueda_lateral"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "hombro",
+  "boca",
+  "humo",
+  "expulsion",
+  "ojo",
+  "correa",
+  "cargador"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 181.4,
+  "alto": 306.589,
+  "largo": 1130.0
+ },
+ "pivotes_mm": {
+  "campana": [
+   59.0,
+   111.0,
+   -590.0
+  ],
+  "cerrojo": [
+   -20.0,
+   152.0,
+   -561.0
+  ],
+  "apoyo_abatible": [
+   0.0,
+   56.0,
+   -151.0
+  ],
+  "gatillo": [
+   0.0,
+   47.0,
+   58.0
+  ],
+  "seguro": [
+   0.0,
+   43.0,
+   31.0
+  ],
+  "rueda_superior": [
+   63.0,
+   216.0,
+   -44.0
+  ],
+  "rueda_lateral": [
+   41.0,
+   194.0,
+   -44.0
+  ]
+ }
+}

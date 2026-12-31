@@ -1,0 +1,74 @@
+{
+ "cod": "LX02",
+ "nombre": "Cierzo C · Subfusil",
+ "clase": "energía",
+ "pais": "España",
+ "anios": "Actualidad ficticia",
+ "quien_la_lleva": "Personal de la empresa ficticia Óptica del Jalón",
+ "largo_mm": 486,
+ "alto_mm": 211,
+ "ancho_mm": 64,
+ "peso_g": 2570,
+ "rasgos": [
+  "Dos largueros finos separan la cantonera de goma de una caja corta y alta",
+  "El puño negro queda cerca del centro, con una segunda presa inclinada bajo el morro",
+  "Entre ambos se recorta el hueco del guardamonte",
+  "Arriba sobresale un visor diminuto de perfil trapezoidal",
+  "La placa gris oliva tiene las esquinas cortadas y tornillos hundidos con los bordes brillantes",
+  "Un cable ocre dibuja una curva bajo la placa",
+  "Las aletas oscuras ocupan casi todo el tercio delantero",
+  "Una ranura ámbar en el costado y un ojo blanco dentro del aro frontal destacan sobre el polímero rozado."
+ ],
+ "materiales": [
+  "Aluminio gris oliva",
+  "polímero negro gastado",
+  "acero satinado",
+  "goma"
+ ],
+ "movil": [
+  "Gatillo, culata extensible y tapa del puño",
+  "Franja ámbar lateral y origen del haz en el disco blanco frontal"
+ ],
+ "agarre": "Derecha en el puño, izquierda en la presa corta, hombro en cantonera, ojo tras visor",
+ "triangulos_totales": {
+  "2": 4124,
+  "1": 12556,
+  "0": 50112
+ },
+ "moviles": [
+  "gatillo",
+  "culata",
+  "pieza_cargador"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "boca",
+  "salida_haz",
+  "ojo",
+  "culata",
+  "hombro"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 64.0,
+  "alto": 210.956,
+  "largo": 485.968
+ },
+ "pivotes_mm": {
+  "gatillo": [
+   0.0,
+   55.0,
+   59.0
+  ],
+  "culata": [
+   0.0,
+   90.0,
+   -38.0
+  ],
+  "pieza_cargador": [
+   0.0,
+   -49.0,
+   -37.0
+  ]
+ }
+}

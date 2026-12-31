@@ -1,0 +1,70 @@
+{
+ "cod": "BA09",
+ "nombre": "Navaja mariposa",
+ "clase": "banda",
+ "pais": "Filipinas",
+ "anios": "Siglo XX",
+ "quien_la_lleva": "Joel el Pipa, recadero de la plaza",
+ "largo_mm": 225,
+ "alto_mm": 30,
+ "ancho_mm": 14,
+ "peso_g": 145,
+ "rasgos": [
+  "Hoja satinada de punta centrada, dos mangos perforados y cierre corto en la cola",
+  "Un mango conserva la pintura negra y el otro tiene una franja plateada del roce con las llaves.",
+  "Dimensiones abierta con los mangos juntos.",
+  "Cotas y peso estimados para el juego. La referencia solo orienta la forma."
+ ],
+ "materiales": [
+  "Acero satinado",
+  "Metal pintado de negro"
+ ],
+ "movil": [
+  "Hoja y dos mangos articulados por separado",
+  "Pestillo de la cola"
+ ],
+ "agarre": "Derecha sobre ambos mangos juntos, izquierda libre",
+ "triangulos_totales": {
+  "2": 3600,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "hoja",
+  "mango",
+  "mango_libre",
+  "pestillo"
+ ],
+ "anclas": [
+  "fuerte",
+  "pivote",
+  "punta"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 12.84,
+  "alto": 29.476,
+  "largo": 225.134
+ },
+ "pivotes_mm": {
+  "hoja": [
+   0.0,
+   0.0,
+   57.0
+  ],
+  "mango": [
+   0.0,
+   5.7,
+   57.0
+  ],
+  "mango_libre": [
+   0.0,
+   -5.7,
+   57.0
+  ],
+  "pestillo": [
+   0.0,
+   -7.0,
+   -50.0
+  ]
+ }
+}

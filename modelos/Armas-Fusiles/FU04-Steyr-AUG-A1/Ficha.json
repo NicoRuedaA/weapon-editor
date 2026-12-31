@@ -1,0 +1,78 @@
+{
+ "cod": "FU04",
+ "nombre": "Steyr AUG A1",
+ "clase": "fusil",
+ "pais": "Austria",
+ "anios": "1977",
+ "quien_la_lleva": "Colección internacional de un museo militar",
+ "largo_mm": 790,
+ "peso_g": 3600,
+ "rasgos": [
+  "Culata y cuerpo en una pieza verde",
+  "Cargador cuadriculado tras la mano",
+  "Visor tubular sobre dos soportes",
+  "Guardamonte que envuelve los dedos",
+  "Puño delantero vertical abatible"
+ ],
+ "materiales": [
+  "polímero verde oliva",
+  "polímero translúcido",
+  "aluminio",
+  "acero",
+  "vidrio óptico"
+ ],
+ "triangulos_totales": {
+  "2": 3598,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "gatillo",
+  "cerrojo",
+  "seguro",
+  "empuñadura_delantera",
+  "pieza_cargador"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 87.332,
+  "alto": 439.914,
+  "largo": 789.406
+ },
+ "pivotes_mm": {
+  "gatillo": [
+   0.0,
+   46.0,
+   49.0
+  ],
+  "cerrojo": [
+   -24.0,
+   72.0,
+   -86.0
+  ],
+  "seguro": [
+   -23.0,
+   48.0,
+   19.0
+  ],
+  "empuñadura_delantera": [
+   0.0,
+   57.0,
+   186.0
+  ],
+  "pieza_cargador": [
+   0.0,
+   8.0,
+   -124.0
+  ]
+ }
+}

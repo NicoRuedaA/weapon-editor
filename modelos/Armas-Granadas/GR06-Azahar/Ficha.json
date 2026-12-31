@@ -1,0 +1,38 @@
+{
+ "cod": "GR06",
+ "nombre": "Azahar (diseño propio)",
+ "clase": "granada",
+ "pais": "Ficticio",
+ "anios": "Actualidad ficticia",
+ "quien_la_lleva": "Ejército de Tierra",
+ "alto_mm": 100,
+ "ancho_mm": 65,
+ "peso_g": 400,
+ "rasgos": [
+  "Cuerpo compacto de extremos redondeados",
+  "Envolvente verde con relieve de agarre",
+  "Cabeza oscura y palanca lateral ancha"
+ ],
+ "materiales": [
+  "Polímero verde mate de textura fina",
+  "Metal oscuro satinado en los dobleces"
+ ],
+ "movil": [
+  "Anilla y palanca como piezas independientes"
+ ],
+ "agarre": "Una mano rodea la envolvente, sin apoyo",
+ "inspiracion": "Instalaza Alhambra D/O (M2)",
+ "triangulos_totales": {
+  "2": 1460,
+  "1": 3810,
+  "0": 9460
+ },
+ "moviles": [
+  "palanca",
+  "anilla"
+ ],
+ "anclas": [
+  "fuerte",
+  "base"
+ ]
+}

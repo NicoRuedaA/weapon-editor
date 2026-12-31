@@ -1,0 +1,54 @@
+{
+ "cod": "SF05",
+ "nombre": "Heckler & Koch MP7A1",
+ "clase": "subfusil",
+ "pais": "Alemania",
+ "anios": "2003",
+ "quien_la_lleva": "UEI de la Guardia Civil",
+ "largo_mm": 638,
+ "alto_mm": 169.5,
+ "ancho_mm": 51,
+ "peso_g": 2100,
+ "rasgos": [
+  "Culata corredera de cantonera recta",
+  "Puño delantero abatible",
+  "Cargador bajo la empuñadura inclinada",
+  "Carril superior de extremo a extremo",
+  "Cuerpo alto con estrías diagonales traseras"
+ ],
+ "materiales": [
+  "polímero negro",
+  "acero",
+  "aluminio anodizado"
+ ],
+ "triangulos_totales": {
+  "2": 4295,
+  "1": 12700,
+  "0": 48000
+ },
+ "moviles": [
+  "culata",
+  "cerrojo",
+  "seguro",
+  "gatillo",
+  "guardamanos",
+  "alza",
+  "mira",
+  "pieza_cargador"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 51.276,
+  "alto": 168.757,
+  "largo": 414.988
+ }
+}

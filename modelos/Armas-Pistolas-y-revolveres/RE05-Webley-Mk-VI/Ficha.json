@@ -1,0 +1,48 @@
+{
+ "cod": "RE05",
+ "nombre": "Webley Mk VI",
+ "clase": "revolver",
+ "pais": "Reino Unido",
+ "anios": "1915–1923 (Webley)",
+ "quien_la_lleva": "Museo de historia militar",
+ "largo_mm": 286,
+ "peso_g": 1100,
+ "rasgos": [
+  "Bisagra gruesa bajo el cañón",
+  "Perfil superior anguloso",
+  "Cierre en arco tras el tambor",
+  "Empuñadura de base cuadrada",
+  "Anilla colgante en el talón"
+ ],
+ "materiales": [
+  "Acero pavonado",
+  "caucho endurecido negro"
+ ],
+ "triangulos_totales": {
+  "2": 3200,
+  "1": 10500,
+  "0": 47998
+ },
+ "moviles": [
+  "gatillo",
+  "martillo",
+  "cerrojo",
+  "grúa",
+  "pieza_cargador"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 43.327,
+  "alto": 168.632,
+  "largo": 285.629
+ }
+}

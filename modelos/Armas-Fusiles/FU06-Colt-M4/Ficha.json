@@ -1,0 +1,76 @@
+{
+ "cod": "FU06",
+ "nombre": "Colt M4",
+ "clase": "fusil",
+ "pais": "Estados Unidos",
+ "anios": "1994",
+ "quien_la_lleva": "Grupo de ficción con material estadounidense",
+ "largo_mm": 838,
+ "peso_g": 2920,
+ "rasgos": [
+  "Culata telescópica con nervio inferior",
+  "Asa superior desmontable",
+  "Punto de mira sobre triángulo hueco",
+  "Guardamanos cilíndrico acanalado",
+  "Cargador con nervios longitudinales y curva baja"
+ ],
+ "materiales": [
+  "aluminio anodizado",
+  "acero fosfatado",
+  "polímero negro"
+ ],
+ "triangulos_totales": {
+  "2": 3563,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "culata",
+  "cerrojo",
+  "seguro",
+  "gatillo",
+  "pieza_cargador"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 70.954,
+  "alto": 257.223,
+  "largo": 837.999
+ },
+ "pivotes_mm": {
+  "culata": [
+   0.0,
+   99.0,
+   -50.0
+  ],
+  "cerrojo": [
+   -18.0,
+   97.0,
+   119.0
+  ],
+  "seguro": [
+   17.0,
+   73.0,
+   28.0
+  ],
+  "gatillo": [
+   0.0,
+   55.0,
+   66.0
+  ],
+  "pieza_cargador": [
+   0.0,
+   31.0,
+   137.0
+  ]
+ }
+}

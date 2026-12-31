@@ -1,0 +1,81 @@
+{
+ "cod": "LA11",
+ "nombre": "Instalaza C90-CR (M3)",
+ "clase": "lanzador",
+ "pais": "España",
+ "anios": "Familia de los años 90",
+ "quien_la_lleva": "Infantería de Marina",
+ "largo_mm": 983,
+ "peso_g": 5000,
+ "rasgos": [
+  "Cilindro verde con aros negros en ambos extremos",
+  "Visor lateral estrecho con ocular de goma",
+  "Cincha larga y caja lateral baja",
+  "Medidas en transporte"
+ ],
+ "materiales": [
+  "Compuesto verde oliva",
+  "Caucho mate rozado",
+  "Tejido de trama gruesa"
+ ],
+ "movil": [
+  "Correa flexible y tapas exteriores independientes"
+ ],
+ "agarre": "Derecha junto a la caja lateral, izquierda bajo la mitad delantera y tubo al hombro",
+ "triangulos_totales": {
+  "2": 3200,
+  "1": 10500,
+  "0": 48000
+ },
+ "moviles": [
+  "pieza_cargador",
+  "tapa_trasera",
+  "gatillo",
+  "cerrojo",
+  "lona"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "hombro",
+  "ojo",
+  "boca",
+  "humo",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 140.999,
+  "alto": 243.706,
+  "largo": 984.142
+ },
+ "pivotes_mm": {
+  "pieza_cargador": [
+   0.0,
+   63.93,
+   468.1
+  ],
+  "tapa_trasera": [
+   0.0,
+   61.65,
+   -502.35
+  ],
+  "gatillo": [
+   -58.23,
+   37.68,
+   36.53
+  ],
+  "cerrojo": [
+   -60.51,
+   31.97,
+   -52.52
+  ],
+  "lona": [
+   0.0,
+   -39.96,
+   -262.59
+  ]
+ }
+}

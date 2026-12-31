@@ -1,0 +1,93 @@
+{
+ "cod": "BA04",
+ "nombre": "Zastava M70AB2 de culata plegable",
+ "clase": "banda",
+ "pais": "Yugoslavia",
+ "anios": "1984 (ejemplar de referencia)",
+ "quien_la_lleva": "Rafa el Muelas, guarda del almacén de recambios",
+ "largo_mm": 900,
+ "alto_mm": 265,
+ "ancho_mm": 80,
+ "peso_g": 4080,
+ "rasgos": [
+  "Culata de dos brazos metálicos plegable por debajo, guardamanos con tres ranuras laterales y cargador curvo",
+  "Largo con culata abierta. Alto y ancho estimados.",
+  "Dos muescas claras atraviesan la veta. El borde de la cantonera conserva pintura azul de la taquilla."
+ ],
+ "materiales": [
+  "Acero pavonado negro",
+  "Madera parda aceitada",
+  "Plástico negro estriado"
+ ],
+ "movil": [
+  "Culata plegable y cantonera articulada",
+  "Cargador, palanca lateral, seguro, gatillo y mira abatible"
+ ],
+ "agarre": "Derecha en el puño, izquierda bajo la madera y culata abierta al hombro",
+ "triangulos_totales": {
+  "2": 3576,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "cerrojo",
+  "seguro",
+  "gatillo",
+  "pieza_cargador",
+  "alza",
+  "culata",
+  "cantonera"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 89.624,
+  "alto": 321.628,
+  "largo": 653.07
+ },
+ "pivotes_mm": {
+  "cerrojo": [
+   -19.0,
+   93.0,
+   122.0
+  ],
+  "seguro": [
+   -18.0,
+   78.0,
+   29.0
+  ],
+  "gatillo": [
+   0.0,
+   51.0,
+   60.0
+  ],
+  "pieza_cargador": [
+   0.0,
+   52.0,
+   144.0
+  ],
+  "alza": [
+   0.0,
+   124.0,
+   246.0
+  ],
+  "culata": [
+   0.0,
+   69.0,
+   -9.0
+  ],
+  "cantonera": [
+   0.0,
+   67.0,
+   244.0
+  ]
+ }
+}

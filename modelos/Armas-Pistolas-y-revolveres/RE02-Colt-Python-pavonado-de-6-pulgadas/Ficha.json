@@ -1,0 +1,51 @@
+{
+ "cod": "RE02",
+ "nombre": "Colt Python pavonado de 6 pulgadas (2024)",
+ "clase": "revolver",
+ "pais": "Estados Unidos",
+ "anios": "2024",
+ "quien_la_lleva": "Tiradores deportivos y coleccionistas",
+ "largo_mm": 292.1,
+ "alto_mm": 139.7,
+ "ancho_mm": 39.37,
+ "peso_g": 1304,
+ "rasgos": [
+  "Banda superior con ventanas rectangulares",
+  "Resalte inferior hasta la boca",
+  "Tambor grande acanalado",
+  "Punto de mira con inserto rojo",
+  "Empuñadura de nogal ensanchada en el talón"
+ ],
+ "materiales": [
+  "Acero pavonado azul profundo y pulido",
+  "nogal",
+  "polímero rojo"
+ ],
+ "triangulos_totales": {
+  "2": 2535,
+  "1": 8100,
+  "0": 31500
+ },
+ "moviles": [
+  "gatillo",
+  "martillo",
+  "cerrojo",
+  "grúa",
+  "pieza_cargador"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 38.83,
+  "alto": 139.55,
+  "largo": 292.192
+ }
+}

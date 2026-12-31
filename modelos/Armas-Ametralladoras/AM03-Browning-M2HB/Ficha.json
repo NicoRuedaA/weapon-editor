@@ -1,0 +1,76 @@
+{
+ "cod": "AM03",
+ "nombre": "Browning M2HB",
+ "clase": "ametralladora",
+ "pais": "Estados Unidos",
+ "anios": "1933",
+ "quien_la_lleva": "Tripulación de vehículo militar del Ejército de Tierra",
+ "largo_mm": 1654,
+ "peso_g": 38000,
+ "rasgos": [
+  "Dos empuñaduras verticales traseras",
+  "Cajón rectangular con remaches",
+  "Camisa corta con perforaciones circulares",
+  "Cañón largo y grueso sin guardamanos",
+  "Alza plegable de marco rectangular"
+ ],
+ "materiales": [
+  "acero fosfatado",
+  "resina fenólica negra"
+ ],
+ "triangulos_totales": {
+  "2": 3600,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "gatillo",
+  "seguro",
+  "cerrojo",
+  "pieza_cargador",
+  "tapa"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "correa",
+  "cargador",
+  "apoyo_bipode"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 927.0,
+  "alto": 489.507,
+  "largo": 2022.533
+ },
+ "pivotes_mm": {
+  "gatillo": [
+   0.0,
+   46.0,
+   29.0
+  ],
+  "seguro": [
+   72.0,
+   34.0,
+   79.0
+  ],
+  "cerrojo": [
+   -68.0,
+   22.0,
+   503.0
+  ],
+  "pieza_cargador": [
+   72.0,
+   19.0,
+   514.0
+  ],
+  "tapa": [
+   0.0,
+   55.0,
+   588.0
+  ]
+ }
+}

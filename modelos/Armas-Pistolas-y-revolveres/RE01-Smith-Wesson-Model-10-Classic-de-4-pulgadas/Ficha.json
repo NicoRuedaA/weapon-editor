@@ -1,0 +1,48 @@
+{
+ "cod": "RE01",
+ "nombre": "Smith & Wesson Model 10 Classic de 4 pulgadas",
+ "clase": "revolver",
+ "pais": "Estados Unidos",
+ "anios": "1957 (nombre Model 10)",
+ "quien_la_lleva": "Vigilantes de seguridad del juego",
+ "largo_mm": 225.43,
+ "peso_g": 1021,
+ "rasgos": [
+  "Cañón recto de grosor uniforme",
+  "Varilla inferior a la vista",
+  "Tambor acanalado de seis plazas",
+  "Punto de mira en rampa",
+  "Cachas de madera con talón cuadrado"
+ ],
+ "materiales": [
+  "Acero pavonado",
+  "madera picada"
+ ],
+ "triangulos_totales": {
+  "2": 2538,
+  "1": 8100,
+  "0": 31500
+ },
+ "moviles": [
+  "gatillo",
+  "martillo",
+  "cerrojo",
+  "grúa",
+  "pieza_cargador"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 37.204,
+  "alto": 122.876,
+  "largo": 224.731
+ }
+}

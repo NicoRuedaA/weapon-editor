@@ -1,0 +1,50 @@
+{
+ "cod": "PI10",
+ "nombre": "FN Browning Hi-Power",
+ "clase": "pistola",
+ "pais": "Bélgica",
+ "anios": "1935–2018 (original)",
+ "quien_la_lleva": "Colecciones privadas y mercado ilegal del juego",
+ "largo_mm": 199,
+ "alto_mm": 127.5,
+ "peso_g": 915,
+ "rasgos": [
+  "Escalón lateral bajo la boca",
+  "Guardamonte pequeño redondeado",
+  "Martillo de espolón curvo macizo con estrías",
+  "Cachas anchas de base recta",
+  "Cola corta sobre el dorso"
+ ],
+ "materiales": [
+  "Acero pavonado",
+  "madera picada"
+ ],
+ "triangulos_totales": {
+  "2": 3178,
+  "1": 10500,
+  "0": 48000
+ },
+ "moviles": [
+  "corredera",
+  "gatillo",
+  "martillo",
+  "palanca",
+  "retenida",
+  "pieza_cargador"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 31.896,
+  "alto": 127.136,
+  "largo": 199.534
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "cod": "LA03",
+ "nombre": "Springfield Armory M79",
+ "clase": "lanzador",
+ "pais": "Estados Unidos",
+ "anios": "1961–1971 (producción estadounidense)",
+ "quien_la_lleva": "Colección militar histórica",
+ "largo_mm": 737,
+ "peso_g": 2720,
+ "rasgos": [
+  "Cañón corto de gran diámetro",
+  "Alza superior de marco rectangular",
+  "Culata de madera muy caída",
+  "Guardamanos corto de madera",
+  "Cantonera gruesa de goma"
+ ],
+ "materiales": [
+  "Madera barnizada",
+  "Metal negro mate",
+  "Goma"
+ ],
+ "triangulos_totales": {
+  "2": 3598,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "gatillo",
+  "cerrojo",
+  "cañón",
+  "alza",
+  "seguro"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "hombro",
+  "ojo",
+  "boca",
+  "expulsion",
+  "humo",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 54.6,
+  "alto": 242.752,
+  "largo": 736.613
+ },
+ "pivotes_mm": {
+  "gatillo": [
+   0.0,
+   -14.0,
+   47.0
+  ],
+  "cerrojo": [
+   0.0,
+   53.0,
+   56.0
+  ],
+  "cañón": [
+   0.0,
+   -7.0,
+   185.0
+  ],
+  "alza": [
+   0.0,
+   62.0,
+   278.0
+  ],
+  "seguro": [
+   0.0,
+   40.0,
+   9.0
+  ]
+ }
+}

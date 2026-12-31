@@ -1,0 +1,70 @@
+{
+ "cod": "ES07",
+ "nombre": "Mossberg 590A1 de 20 pulgadas con protector",
+ "clase": "escopeta",
+ "pais": "Estados Unidos",
+ "anios": "Década de 1990",
+ "quien_la_lleva": "Banda con material importado en la ficción",
+ "largo_mm": 1041,
+ "peso_g": 3175,
+ "rasgos": [
+  "Culata fija",
+  "Protector perforado",
+  "Corredera estriada",
+  "Seguro superior",
+  "Depósito largo"
+ ],
+ "materiales": [
+  "Aluminio negro",
+  "Acero pavonado mate",
+  "Polímero negro"
+ ],
+ "triangulos_totales": {
+  "2": 3598,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "gatillo",
+  "cerrojo",
+  "seguro",
+  "corredera"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 44.281,
+  "alto": 177.185,
+  "largo": 1041.0
+ },
+ "pivotes_mm": {
+  "gatillo": [
+   0.0,
+   -2.0,
+   66.0
+  ],
+  "cerrojo": [
+   0.0,
+   33.0,
+   158.0
+  ],
+  "seguro": [
+   0.0,
+   49.0,
+   58.0
+  ],
+  "corredera": [
+   0.0,
+   6.0,
+   423.0
+  ]
+ }
+}

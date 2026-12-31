@@ -1,0 +1,50 @@
+{
+ "cod": "PI04",
+ "nombre": "Walther P99 9 mm",
+ "clase": "pistola",
+ "pais": "Alemania",
+ "anios": "1997–2023",
+ "quien_la_lleva": "Mossos d’Esquadra",
+ "largo_mm": 180,
+ "alto_mm": 135,
+ "ancho_mm": 29,
+ "peso_g": 630,
+ "rasgos": [
+  "Morro estrechado por facetas",
+  "Estrías traseras oblicuas",
+  "Dorso de agarre curvo y separado",
+  "Palanca al ras del guardamonte",
+  "Rebaje ovalado para el pulgar"
+ ],
+ "materiales": [
+  "Acero oscuro",
+  "polímero texturado"
+ ],
+ "triangulos_totales": {
+  "2": 2425,
+  "1": 8098,
+  "0": 31500
+ },
+ "moviles": [
+  "corredera",
+  "gatillo",
+  "palanca",
+  "pieza_cargador",
+  "retenida"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 28.549,
+  "alto": 135.061,
+  "largo": 179.789
+ }
+}

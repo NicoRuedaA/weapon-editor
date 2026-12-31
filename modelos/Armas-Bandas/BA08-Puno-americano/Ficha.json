@@ -1,0 +1,43 @@
+{
+ "cod": "BA08",
+ "nombre": "Puño americano",
+ "clase": "banda",
+ "pais": "España",
+ "anios": "Actualidad",
+ "quien_la_lleva": "Vero la Rubia, cobradora del billar",
+ "largo_mm": 112,
+ "alto_mm": 66,
+ "ancho_mm": 12,
+ "peso_g": 165,
+ "rasgos": [
+  "Cuatro huecos ovalados, nudillos redondeados y apoyo de palma arqueado",
+  "Latón apagado en los rincones y pulido en los bordes. Una cara tiene las marcas de las monedas del bolsillo.",
+  "Largo de lado a lado y ancho correspondiente al grosor.",
+  "Cotas y peso estimados para el juego. La referencia solo orienta la forma."
+ ],
+ "materiales": [
+  "Latón envejecido con puntos verdosos"
+ ],
+ "movil": [],
+ "agarre": "Cuatro dedos de la derecha en los huecos y arco sobre la palma, izquierda libre",
+ "triangulos_totales": {
+  "2": 3593,
+  "1": 11500,
+  "0": 17540
+ },
+ "moviles": [],
+ "anclas": [
+  "fuerte",
+  "golpe",
+  "meñique",
+  "anular",
+  "medio",
+  "índice"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 11.878,
+  "alto": 64.856,
+  "largo": 112.076
+ },
+ "pivotes_mm": {}
+}

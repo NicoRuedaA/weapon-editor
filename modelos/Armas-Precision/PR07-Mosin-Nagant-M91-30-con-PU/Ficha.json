@@ -1,0 +1,91 @@
+{
+ "cod": "PR07",
+ "nombre": "Mosin-Nagant M91/30 con PU",
+ "clase": "precision",
+ "pais": "Unión Soviética",
+ "anios": "Desde 1942",
+ "quien_la_lleva": "Coleccionista",
+ "largo_mm": 1232,
+ "peso_g": 4000,
+ "rasgos": [
+  "Perfil de madera casi hasta la punta, dos abrazaderas finas y caja fija que sobresale por debajo",
+  "Visor corto sobre pie lateral alto y maneta curva",
+  "Cotas del fusil sin visor"
+ ],
+ "materiales": [
+  "Abedul teñido oscuro",
+  "acero pavonado pulido en los bordes"
+ ],
+ "movil": [
+  "Cerrojo manual con pomo, tapa inferior",
+  "Tapas y ruedas del visor"
+ ],
+ "agarre": "Derecha en muñeca recta e izquierda en fuste largo. Hombro en cantonera y ojo tras el ocular. Apoyo en la mano delantera",
+ "triangulos_totales": {
+  "2": 3598,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "gatillo",
+  "pieza_cargador",
+  "cerrojo",
+  "tapa_ocular",
+  "tapa_objetivo",
+  "rueda_superior",
+  "rueda_lateral"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "hombro",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa",
+  "ojo"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 93.992,
+  "alto": 236.5,
+  "largo": 1232.0
+ },
+ "pivotes_mm": {
+  "gatillo": [
+   0.0,
+   -8.0,
+   62.0
+  ],
+  "pieza_cargador": [
+   0.0,
+   -16.0,
+   200.0
+  ],
+  "cerrojo": [
+   0.0,
+   50.0,
+   121.0
+  ],
+  "tapa_ocular": [
+   3.0,
+   102.0,
+   47.0
+  ],
+  "tapa_objetivo": [
+   3.0,
+   101.0,
+   315.0
+  ],
+  "rueda_superior": [
+   3.0,
+   104.0,
+   215.0
+  ],
+  "rueda_lateral": [
+   -17.0,
+   84.0,
+   215.0
+  ]
+ }
+}

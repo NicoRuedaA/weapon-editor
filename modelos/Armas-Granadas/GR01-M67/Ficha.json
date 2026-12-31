@@ -1,0 +1,37 @@
+{
+ "cod": "GR01",
+ "nombre": "M67",
+ "clase": "granada",
+ "pais": "Estados Unidos",
+ "anios": "1968",
+ "quien_la_lleva": "Mercado negro",
+ "alto_mm": 90,
+ "ancho_mm": 64,
+ "peso_g": 400,
+ "rasgos": [
+  "Cuerpo casi esférico y liso",
+  "Cuello corto",
+  "Palanca plana ceñida al costado y anilla lateral"
+ ],
+ "materiales": [
+  "Metal oliva mate con roces finos",
+  "Acero gris en la anilla"
+ ],
+ "movil": [
+  "Anilla oscilante y palanca independiente"
+ ],
+ "agarre": "Una mano alrededor de la esfera, sin apoyo",
+ "triangulos_totales": {
+  "2": 1460,
+  "1": 3810,
+  "0": 9460
+ },
+ "moviles": [
+  "palanca",
+  "anilla"
+ ],
+ "anclas": [
+  "fuerte",
+  "base"
+ ]
+}

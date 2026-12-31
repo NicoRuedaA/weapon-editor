@@ -1,0 +1,76 @@
+{
+ "cod": "PR01",
+ "nombre": "Winchester Model 94 Carbine",
+ "clase": "precision",
+ "pais": "Estados Unidos",
+ "anios": "Desde 1894 (familia Model 94)",
+ "quien_la_lleva": "Cazador de monte y coleccionista",
+ "largo_mm": 965,
+ "peso_g": 3062,
+ "rasgos": [
+  "Palanca ovalada bajo la muñeca",
+  "Martillo exterior con espolón",
+  "Depósito hasta la boca",
+  "Dos abrazaderas estrechas",
+  "Culata de línea recta"
+ ],
+ "materiales": [
+  "Nogal",
+  "Acero pavonado"
+ ],
+ "triangulos_totales": {
+  "2": 3600,
+  "1": 11500,
+  "0": 35650
+ },
+ "moviles": [
+  "pieza_cargador",
+  "cerrojo",
+  "martillo",
+  "palanca",
+  "gatillo"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "hombro",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa",
+  "ojo"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 46.8,
+  "alto": 187.548,
+  "largo": 965.0
+ },
+ "pivotes_mm": {
+  "pieza_cargador": [
+   -17.0,
+   25.0,
+   146.0
+  ],
+  "cerrojo": [
+   0.0,
+   48.0,
+   117.0
+  ],
+  "martillo": [
+   0.0,
+   40.0,
+   52.0
+  ],
+  "palanca": [
+   0.0,
+   4.0,
+   90.0
+  ],
+  "gatillo": [
+   0.0,
+   2.0,
+   59.0
+  ]
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "cod": "LA13",
+ "nombre": "MILAN con puesto de tiro",
+ "clase": "lanzador",
+ "pais": "Francia y Alemania Occidental",
+ "anios": "1972",
+ "quien_la_lleva": "Unidad contracarro",
+ "largo_mm": 1200,
+ "peso_g": 16400,
+ "rasgos": [
+  "Tubo horizontal sobre trípode bajo",
+  "Caja óptica voluminosa con ocular trasero",
+  "Patas cortas muy abiertas",
+  "Largo del tubo y peso del puesto con trípode sin tubo"
+ ],
+ "materiales": [
+  "Metal verde militar con pintura saltada en los pies",
+  "Goma acanalada",
+  "Cristal oscuro"
+ ],
+ "movil": [
+  "Cabezal orientable, patas plegables y tubo independiente"
+ ],
+ "agarre": "Manos en los mandos laterales, peso sobre el trípode en el suelo",
+ "triangulos_totales": {
+  "2": 3518,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "pata_1",
+  "pata_2",
+  "pata_3",
+  "cuna",
+  "armazón",
+  "pieza_cargador",
+  "visor",
+  "objetivo",
+  "ocular",
+  "guardamonte",
+  "gatillo",
+  "cerrojo",
+  "cohete"
+ ],
+ "anclas": [
+  "suelo",
+  "boca",
+  "humo",
+  "expulsion",
+  "fuerte",
+  "apoyo",
+  "ojo",
+  "culata",
+  "correa",
+  "cargador"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 1158.119,
+  "alto": 900.38,
+  "largo": 1200.0
+ },
+ "pivotes_mm": {
+  "pata_1": [
+   40.33,
+   318.0,
+   -64.42
+  ],
+  "pata_2": [
+   65.3,
+   318.0,
+   38.88
+  ],
+  "pata_3": [
+   -55.12,
+   318.0,
+   52.32
+  ],
+  "cuna": [
+   0.0,
+   353.0,
+   0.0
+  ],
+  "armazón": [
+   0.0,
+   451.0,
+   36.0
+  ],
+  "pieza_cargador": [
+   -145.0,
+   738.0,
+   -132.0
+  ],
+  "visor": [
+   105.0,
+   696.0,
+   56.0
+  ],
+  "objetivo": [
+   113.0,
+   718.0,
+   313.0
+  ],
+  "ocular": [
+   113.0,
+   700.0,
+   -287.0
+  ],
+  "guardamonte": [
+   196.0,
+   650.0,
+   -184.0
+  ],
+  "gatillo": [
+   194.0,
+   660.0,
+   -155.0
+  ],
+  "cerrojo": [
+   -176.0,
+   632.0,
+   -213.0
+  ],
+  "cohete": [
+   -545.0,
+   135.0,
+   -415.0
+  ]
+ }
+}

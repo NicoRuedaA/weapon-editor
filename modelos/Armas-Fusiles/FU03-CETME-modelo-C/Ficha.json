@@ -1,0 +1,71 @@
+{
+ "cod": "FU03",
+ "nombre": "CETME modelo C",
+ "clase": "fusil",
+ "pais": "España",
+ "anios": "1964–1976",
+ "quien_la_lleva": "Museo militar y antiguos soldados españoles",
+ "largo_mm": 1015,
+ "peso_g": 4400,
+ "rasgos": [
+  "Guardamanos de madera perforado",
+  "Culata de madera con lomo recto",
+  "Cargador ancho y corto",
+  "Mira frontal en aro elevado",
+  "Tubo superior casi paralelo al cañón"
+ ],
+ "materiales": [
+  "madera barnizada",
+  "acero fosfatado",
+  "plástico negro",
+  "goma"
+ ],
+ "triangulos_totales": {
+  "2": 3598,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "cerrojo",
+  "seguro",
+  "gatillo",
+  "pieza_cargador"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "correa",
+  "cargador"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 93.438,
+  "alto": 273.5,
+  "largo": 1015.0
+ },
+ "pivotes_mm": {
+  "cerrojo": [
+   -19.0,
+   95.0,
+   148.0
+  ],
+  "seguro": [
+   19.0,
+   63.0,
+   9.0
+  ],
+  "gatillo": [
+   0.0,
+   45.0,
+   63.0
+  ],
+  "pieza_cargador": [
+   0.0,
+   39.0,
+   159.0
+  ]
+ }
+}

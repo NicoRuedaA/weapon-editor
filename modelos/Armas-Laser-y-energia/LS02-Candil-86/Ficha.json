@@ -1,0 +1,72 @@
+{
+ "cod": "LS02",
+ "nombre": "Candil 86",
+ "clase": "láser",
+ "pais": "España",
+ "anios": "Siglo XXI",
+ "quien_la_lleva": "Policía",
+ "largo_mm": 86,
+ "alto_mm": 46.4,
+ "ancho_mm": 37.3,
+ "peso_g": 134,
+ "rasgos": [
+  "Linterna de pistola con cabeza circular y corona estriada, cuerpo corto de lados planos y pequeño cilindro láser bajo el reflector"
+ ],
+ "materiales": [
+  "Aluminio negro",
+  "goma",
+  "cristal claro"
+ ],
+ "movil": [
+  "Aletas traseras y tapa",
+  "Luz blanca en el reflector y origen del haz rojo en el ojo inferior"
+ ],
+ "agarre": "Ancla superior. Manos y línea de ojo de la pistola, sin apoyo de hombro",
+ "diseno_propio": true,
+ "triangulos_totales": {
+  "2": 3600,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "rueda",
+  "tapa",
+  "aleta_izquierda",
+  "aleta_derecha"
+ ],
+ "anclas": [
+  "rail",
+  "salida_punto",
+  "salida_haz",
+  "boca",
+  "luz",
+  "punto"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 37.371,
+  "alto": 46.5,
+  "largo": 86.0
+ },
+ "pivotes_mm": {
+  "rueda": [
+   -16.0,
+   -3.0,
+   0.0
+  ],
+  "tapa": [
+   0.0,
+   -28.0,
+   -21.0
+  ],
+  "aleta_izquierda": [
+   13.0,
+   -16.0,
+   -23.0
+  ],
+  "aleta_derecha": [
+   -13.0,
+   -16.0,
+   -23.0
+  ]
+ }
+}

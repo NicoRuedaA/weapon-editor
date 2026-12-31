@@ -1,0 +1,116 @@
+{
+ "cod": "PR11",
+ "nombre": "Sako TRG-42",
+ "clase": "precision",
+ "pais": "Finlandia",
+ "anios": "Desde 1999",
+ "quien_la_lleva": "Tirador militar",
+ "largo_mm": 1200,
+ "peso_g": 5100,
+ "rasgos": [
+  "Lomo escalonado, empuñadura casi vertical integrada en la culata verde y delantera ancha con bípode envolvente",
+  "Visor Zeiss de campana pronunciada",
+  "Cotas sin freno ni accesorios"
+ ],
+ "materiales": [
+  "Compuesto verde intenso",
+  "acero negro mate",
+  "goma"
+ ],
+ "movil": [
+  "Cerrojo manual, cargador, carrillera, cantonera y bípode",
+  "Ruedas del visor"
+ ],
+ "agarre": "Derecha en cuello vertical e izquierda en delantera verde. Hombro en cantonera y ojo tras el ocular. Apoyo en bípode",
+ "triangulos_totales": {
+  "2": 3592,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "cantonera",
+  "carrillera",
+  "cerrojo",
+  "gatillo",
+  "seguro",
+  "pieza_cargador",
+  "rueda_superior",
+  "rueda_lateral",
+  "bípode",
+  "pata_izquierda",
+  "pata_derecha"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "hombro",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa",
+  "ojo"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 329.0,
+  "alto": 351.993,
+  "largo": 1260.0
+ },
+ "pivotes_mm": {
+  "cantonera": [
+   0.0,
+   23.0,
+   -272.0
+  ],
+  "carrillera": [
+   0.0,
+   41.0,
+   -144.0
+  ],
+  "cerrojo": [
+   0.0,
+   98.0,
+   102.0
+  ],
+  "gatillo": [
+   0.0,
+   37.0,
+   81.0
+  ],
+  "seguro": [
+   0.0,
+   38.0,
+   118.0
+  ],
+  "pieza_cargador": [
+   0.0,
+   36.0,
+   187.0
+  ],
+  "rueda_superior": [
+   0.0,
+   191.0,
+   201.0
+  ],
+  "rueda_lateral": [
+   -28.0,
+   163.0,
+   201.0
+  ],
+  "bípode": [
+   0.0,
+   103.0,
+   513.0
+  ],
+  "pata_izquierda": [
+   30.0,
+   87.0,
+   530.0
+  ],
+  "pata_derecha": [
+   -30.0,
+   87.0,
+   530.0
+  ]
+ }
+}

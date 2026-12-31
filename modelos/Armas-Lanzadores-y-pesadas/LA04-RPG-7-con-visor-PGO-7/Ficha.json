@@ -1,0 +1,55 @@
+{
+ "cod": "LA04",
+ "nombre": "RPG-7 con visor PGO-7",
+ "clase": "lanzador",
+ "pais": "Unión Soviética",
+ "anios": "1961",
+ "quien_la_lleva": "Mercado negro",
+ "largo_mm": 950,
+ "peso_g": 7000,
+ "rasgos": [
+  "Campana trasera muy abierta",
+  "Camisa central de madera con dos abrazaderas",
+  "Dos puños y visor elevado a un lado",
+  "Largo y peso sin la pieza frontal suelta"
+ ],
+ "materiales": [
+  "Acero pavonado con cantos pulidos",
+  "Madera parda rayada",
+  "Goma negra"
+ ],
+ "movil": [
+  "Correa flexible, miras abatibles y pieza frontal ojival independiente"
+ ],
+ "agarre": "Derecha en el puño delantero, izquierda en el trasero y tubo al hombro",
+ "triangulos_totales": {
+  "2": 3170,
+  "1": 10500,
+  "0": 48000
+ },
+ "moviles": [
+  "cohete",
+  "gatillo",
+  "mira_delantera",
+  "cerrojo",
+  "lona",
+  "pieza_cargador"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "hombro",
+  "ojo",
+  "boca",
+  "humo",
+  "correa",
+  "expulsion",
+  "cargador"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 178.019,
+  "alto": 292.307,
+  "largo": 1357.605
+ }
+}

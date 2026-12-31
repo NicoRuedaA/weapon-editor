@@ -1,0 +1,58 @@
+{
+ "cod": "BA06",
+ "nombre": "Desert Eagle Mark XIX",
+ "clase": "banda",
+ "pais": "Estados Unidos",
+ "anios": "Década de 1990",
+ "quien_la_lleva": "Bruno, portero del reservado, lleva la negra. El jefe, Toni el Marqués, se reserva la dorada.",
+ "largo_mm": 273,
+ "alto_mm": 159,
+ "ancho_mm": 40,
+ "peso_g": 2041,
+ "rasgos": [
+  "Perfil alto, frente facetado, lomo acanalado y guardamonte amplio",
+  "Ancho total estimado. Los 32 mm publicados corresponden a la corredera. Peso aproximado con cargador vacío.",
+  "La negra tiene el canto del morro pulido por la funda. En la dorada se ven arañazos finos de los anillos del Marqués junto a la cacha."
+ ],
+ "materiales": [
+  "Acero negro satinado o acabado dorado brillante",
+  "Goma negra rugosa en ambas versiones"
+ ],
+ "movil": [
+  "Corredera, martillo, seguro, gatillo, retenes y cargador"
+ ],
+ "agarre": "Derecha en la empuñadura e izquierda de apoyo sobre la derecha",
+ "acabados": [
+  "Negro satinado",
+  "Dorado brillante del Marqués"
+ ],
+ "triangulos_totales": {
+  "2": 3177,
+  "1": 10500,
+  "0": 48000
+ },
+ "moviles": [
+  "corredera",
+  "gatillo",
+  "martillo",
+  "palanca",
+  "retenida",
+  "reten",
+  "pieza_cargador"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 40.098,
+  "alto": 159.0,
+  "largo": 272.933
+ }
+}

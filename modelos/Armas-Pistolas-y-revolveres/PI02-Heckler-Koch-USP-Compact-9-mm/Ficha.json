@@ -1,0 +1,51 @@
+{
+ "cod": "PI02",
+ "nombre": "Heckler & Koch USP Compact 9 mm",
+ "clase": "pistola",
+ "pais": "Alemania",
+ "anios": "1996",
+ "quien_la_lleva": "Policía Nacional y policías locales",
+ "largo_mm": 173,
+ "alto_mm": 127,
+ "ancho_mm": 34,
+ "peso_g": 730,
+ "rasgos": [
+  "Corredera alta de planos inclinados",
+  "Guardamonte ancho y anguloso",
+  "Palanca lateral larga sobre el pulgar",
+  "Martillo recortado",
+  "Paletas bajo la unión del guardamonte"
+ ],
+ "materiales": [
+  "Acero ennegrecido",
+  "polímero negro rugoso"
+ ],
+ "triangulos_totales": {
+  "2": 2746,
+  "1": 8100,
+  "0": 31500
+ },
+ "moviles": [
+  "corredera",
+  "gatillo",
+  "martillo",
+  "palanca",
+  "pieza_cargador",
+  "retenida"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 33.27,
+  "alto": 128.139,
+  "largo": 172.899
+ }
+}

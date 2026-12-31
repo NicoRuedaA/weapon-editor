@@ -1,0 +1,57 @@
+{
+ "cod": "BA02",
+ "nombre": "Ingram MAC-10",
+ "clase": "banda",
+ "pais": "Estados Unidos",
+ "anios": "Década de 1970",
+ "quien_la_lleva": "Dani el Flaco, atracador del salón de apuestas",
+ "largo_mm": 548,
+ "alto_mm": 255,
+ "ancho_mm": 50,
+ "peso_g": 2840,
+ "rasgos": [
+  "Cuerpo rectangular bajo, pomo superior y cargador recto que sobresale del puño",
+  "Culata de varilla extendida. Altura estimada con cargador largo.",
+  "La correa delantera está deshilachada. Una esquina del cuerpo tiene un golpe en media luna y el metal al aire."
+ ],
+ "materiales": [
+  "Acero negro mate",
+  "Polímero negro granulado",
+  "Cincha de nailon descolorida"
+ ],
+ "movil": [
+  "Culata extensible y cantonera abatible",
+  "Pomo superior, gatillo, seguro y cargador",
+  "Cincha flexible"
+ ],
+ "agarre": "Derecha en el puño, izquierda en la cincha y cantonera al hombro",
+ "triangulos_totales": {
+  "2": 3198,
+  "1": 10500,
+  "0": 48000
+ },
+ "moviles": [
+  "cerrojo",
+  "seguro",
+  "gatillo",
+  "remate",
+  "cantonera",
+  "pieza_cargador",
+  "cincha"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 49.931,
+  "alto": 258.544,
+  "largo": 548.489
+ }
+}

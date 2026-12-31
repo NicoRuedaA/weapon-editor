@@ -1,0 +1,50 @@
+{
+ "cod": "SF01",
+ "nombre": "Heckler & Koch MP5 (culata fija)",
+ "clase": "subfusil",
+ "pais": "Alemania Occidental",
+ "anios": "1966",
+ "quien_la_lleva": "GEO y GOES de la Policía Nacional",
+ "largo_mm": 680,
+ "alto_mm": 260,
+ "ancho_mm": 50,
+ "peso_g": 2540,
+ "rasgos": [
+  "Punto de mira en aro",
+  "Cajón tubular con nervaduras",
+  "Guardamanos ancho en cuña",
+  "Cargador curvo estrecho",
+  "Culata maciza con rebaje lateral"
+ ],
+ "materiales": [
+  "acero fosfatado",
+  "polímero negro",
+  "goma"
+ ],
+ "triangulos_totales": {
+  "2": 4300,
+  "1": 12700,
+  "0": 48000
+ },
+ "moviles": [
+  "cerrojo",
+  "gatillo",
+  "seguro",
+  "pieza_cargador"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 49.032,
+  "alto": 260.079,
+  "largo": 679.452
+ }
+}

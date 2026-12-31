@@ -1,0 +1,73 @@
+{
+ "cod": "LA09",
+ "nombre": "AT4",
+ "clase": "lanzador",
+ "pais": "Suecia",
+ "anios": "Década de 1980",
+ "quien_la_lleva": "Armero del cuartel",
+ "largo_mm": 1020,
+ "peso_g": 6700,
+ "rasgos": [
+  "Tubo grueso de perfil recto",
+  "Aro delantero negro muy ancho",
+  "Dos cubiertas de mira escalonadas y tope inferior"
+ ],
+ "materiales": [
+  "Compuesto verde mate",
+  "Goma negra con polvo en el borde",
+  "Lona verde"
+ ],
+ "movil": [
+  "Miras emergentes, apoyo abatible y bandolera"
+ ],
+ "agarre": "Derecha en la zona superior, izquierda bajo el tubo y tope al hombro",
+ "triangulos_totales": {
+  "2": 3600,
+  "1": 11500,
+  "0": 42606
+ },
+ "moviles": [
+  "apoyo_abatible",
+  "cerrojo",
+  "mira_delantera",
+  "gatillo"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "hombro",
+  "boca",
+  "humo",
+  "expulsion",
+  "ojo",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 193.756,
+  "alto": 254.032,
+  "largo": 1020.0
+ },
+ "pivotes_mm": {
+  "apoyo_abatible": [
+   0.0,
+   -142.0,
+   -14.0
+  ],
+  "cerrojo": [
+   0.0,
+   1.0,
+   31.0
+  ],
+  "mira_delantera": [
+   0.0,
+   -2.0,
+   228.0
+  ],
+  "gatillo": [
+   0.0,
+   11.0,
+   3.0
+  ]
+ }
+}

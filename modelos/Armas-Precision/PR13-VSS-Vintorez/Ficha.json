@@ -1,0 +1,91 @@
+{
+ "cod": "PR13",
+ "nombre": "VSS Vintorez",
+ "clase": "precision",
+ "pais": "Unión Soviética",
+ "anios": "1987",
+ "quien_la_lleva": "Mercado negro",
+ "largo_mm": 894,
+ "peso_g": 2600,
+ "rasgos": [
+  "Semiautomático corto con silenciador integrado de diámetro uniforme, punto de mira sobre el cilindro, culata de madera calada y visor lateral PSO-1-1",
+  "Peso base sin visor"
+ ],
+ "materiales": [
+  "Contrachapado claro",
+  "chapa negra",
+  "polímero oscuro"
+ ],
+ "movil": [
+  "Maneta del cerrojo, cargador y culata separable",
+  "Ruedas del visor"
+ ],
+ "agarre": "Derecha en puño de madera e izquierda en guardamanos negro corto. Hombro en cantonera y ojo tras el ocular. Apoyo en la mano delantera",
+ "triangulos_totales": {
+  "2": 3535,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "culata",
+  "cerrojo",
+  "seguro",
+  "gatillo",
+  "pieza_cargador",
+  "rueda_superior",
+  "rueda_lateral"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "hombro",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa",
+  "ojo"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 84.949,
+  "alto": 247.788,
+  "largo": 894.002
+ },
+ "pivotes_mm": {
+  "culata": [
+   0.0,
+   52.0,
+   -16.0
+  ],
+  "cerrojo": [
+   -17.0,
+   79.0,
+   161.0
+  ],
+  "seguro": [
+   -20.0,
+   61.0,
+   37.0
+  ],
+  "gatillo": [
+   0.0,
+   54.0,
+   62.0
+  ],
+  "pieza_cargador": [
+   0.0,
+   32.0,
+   139.0
+  ],
+  "rueda_superior": [
+   19.0,
+   168.0,
+   105.0
+  ],
+  "rueda_lateral": [
+   -3.0,
+   146.0,
+   105.0
+  ]
+ }
+}

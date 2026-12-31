@@ -1,0 +1,122 @@
+{
+ "cod": "PR09",
+ "nombre": "Remington M24 SWS",
+ "clase": "precision",
+ "pais": "Estados Unidos",
+ "anios": "1988",
+ "quien_la_lleva": "Tirador militar",
+ "largo_mm": 1092,
+ "peso_g": 5490,
+ "rasgos": [
+  "Culata negra de lomo recto con cantonera separada por rueda moleteada",
+  "Cañón grueso, visor Leupold M3A de tubo largo y bípode Harris",
+  "Peso sin visor"
+ ],
+ "materiales": [
+  "Compuesto negro moteado",
+  "goma",
+  "acero mate"
+ ],
+ "movil": [
+  "Cerrojo manual, tapa inferior, cantonera regulable y patas del bípode",
+  "Tapas y ruedas del visor"
+ ],
+ "agarre": "Derecha en cuello abultado e izquierda en parte plana del fuste. Hombro en cantonera y ojo tras el ocular. Apoyo en bípode",
+ "triangulos_totales": {
+  "2": 3594,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "cantonera",
+  "cerrojo",
+  "seguro",
+  "gatillo",
+  "pieza_cargador",
+  "tapa_ocular",
+  "tapa_objetivo",
+  "rueda_superior",
+  "rueda_lateral",
+  "bípode",
+  "pata_izquierda",
+  "pata_derecha"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "hombro",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa",
+  "ojo"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 269.965,
+  "alto": 341.26,
+  "largo": 1091.337
+ },
+ "pivotes_mm": {
+  "cantonera": [
+   0.0,
+   -8.0,
+   -198.0
+  ],
+  "cerrojo": [
+   0.0,
+   56.0,
+   92.0
+  ],
+  "seguro": [
+   -13.0,
+   53.0,
+   70.0
+  ],
+  "gatillo": [
+   0.0,
+   7.0,
+   71.0
+  ],
+  "pieza_cargador": [
+   0.0,
+   13.0,
+   209.0
+  ],
+  "tapa_ocular": [
+   0.0,
+   123.0,
+   19.0
+  ],
+  "tapa_objetivo": [
+   0.0,
+   124.0,
+   401.0
+  ],
+  "rueda_superior": [
+   0.0,
+   125.0,
+   163.0
+  ],
+  "rueda_lateral": [
+   -22.0,
+   103.0,
+   163.0
+  ],
+  "bípode": [
+   0.0,
+   23.0,
+   462.0
+  ],
+  "pata_izquierda": [
+   23.0,
+   2.0,
+   463.0
+  ],
+  "pata_derecha": [
+   -23.0,
+   2.0,
+   463.0
+  ]
+ }
+}

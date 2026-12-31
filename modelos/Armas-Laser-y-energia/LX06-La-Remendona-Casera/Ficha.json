@@ -1,0 +1,74 @@
+{
+ "cod": "LX06",
+ "nombre": "La Remendona · Casera",
+ "clase": "energía",
+ "pais": "España",
+ "anios": "Actualidad ficticia",
+ "quien_la_lleva": "Mecánico del barrio",
+ "largo_mm": 674,
+ "alto_mm": 267,
+ "ancho_mm": 114,
+ "peso_g": 5310,
+ "rasgos": [
+  "Culata de tabla remendada con chapa y cinta aislante",
+  "Mango de taladro con talón rojo",
+  "Caja verde y chapa azul con ventilación",
+  "Escape con abrazaderas y faro de moto",
+  "Batería roja sujeta con bridas y dos cables combados"
+ ],
+ "materiales": [
+  "Chapa verde descascarillada",
+  "madera oscura",
+  "goma",
+  "latón",
+  "acero oxidado"
+ ],
+ "movil": [
+  "Gatillo, asa y tapa de la caja",
+  "Piloto rojo lateral y origen del haz en el disco amarillo frontal"
+ ],
+ "agarre": "Derecha en goma, izquierda bajo la caja, hombro en madera, ojo sobre el asa y apoyo en los flejes",
+ "triangulos_totales": {
+  "2": 3532,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "asa",
+  "gatillo",
+  "tapa"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "boca",
+  "salida_haz",
+  "ojo",
+  "culata",
+  "hombro",
+  "base",
+  "cargador"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 119.575,
+  "alto": 269.125,
+  "largo": 673.972
+ },
+ "pivotes_mm": {
+  "asa": [
+   0.0,
+   136.0,
+   32.0
+  ],
+  "gatillo": [
+   0.0,
+   47.0,
+   45.0
+  ],
+  "tapa": [
+   0.0,
+   47.0,
+   215.0
+  ]
+ }
+}

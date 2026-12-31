@@ -1,0 +1,49 @@
+{
+ "cod": "PI01",
+ "nombre": "Glock 17 Gen5",
+ "clase": "pistola",
+ "pais": "Austria",
+ "anios": "2017",
+ "quien_la_lleva": "Policía local",
+ "largo_mm": 202,
+ "alto_mm": 139,
+ "ancho_mm": 34,
+ "peso_g": 708,
+ "rasgos": [
+  "Corredera prismática con morro biselado",
+  "Frente de empuñadura sin surcos",
+  "Base ensanchada",
+  "Guardamonte de frente recto",
+  "Gatillo con lengüeta central"
+ ],
+ "materiales": [
+  "Acero negro satinado",
+  "polímero negro granulado"
+ ],
+ "triangulos_totales": {
+  "2": 2550,
+  "1": 8100,
+  "0": 31498
+ },
+ "moviles": [
+  "corredera",
+  "gatillo",
+  "palanca",
+  "pieza_cargador"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 33.53,
+  "alto": 140.277,
+  "largo": 201.941
+ }
+}

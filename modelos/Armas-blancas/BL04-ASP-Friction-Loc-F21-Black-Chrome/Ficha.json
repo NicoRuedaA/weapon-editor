@@ -1,0 +1,39 @@
+{
+ "cod": "BL04",
+ "nombre": "ASP Friction Loc F21 Black Chrome",
+ "clase": "blanca",
+ "pais": "Estados Unidos",
+ "quien_la_lleva": "Patrullas de policía local en el juego",
+ "largo_mm": 510,
+ "peso_g": 462,
+ "rasgos": [
+  "Empuñadura cilíndrica negra",
+  "Tapón circular posterior",
+  "Dos tramos metálicos visibles al extender",
+  "Diámetros escalonados",
+  "Punta abultada y redondeada"
+ ],
+ "materiales": [
+  "Acero cromado negro",
+  "Espuma de agarre"
+ ],
+ "triangulos_totales": {
+  "2": 4300,
+  "1": 12700,
+  "0": 19340
+ },
+ "moviles": [
+  "intermedio",
+  "puntera"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "punta"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 26.8,
+  "alto": 26.8,
+  "largo": 510.0
+ }
+}

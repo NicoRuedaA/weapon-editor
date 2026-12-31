@@ -1,0 +1,49 @@
+{
+ "cod": "GR07",
+ "nombre": "M18 de humo violeta",
+ "clase": "granada",
+ "pais": "Estados Unidos",
+ "anios": "Década de 1940",
+ "quien_la_lleva": "Unidad de apoyo",
+ "alto_mm": 146,
+ "ancho_mm": 64,
+ "peso_g": 540,
+ "rasgos": [
+  "Bote cilíndrico alto",
+  "Rebordes de lata en ambos extremos",
+  "Tapa violeta y palanca larga"
+ ],
+ "materiales": [
+  "Chapa verde mate con abolladuras leves",
+  "Esmalte violeta desgastado en el canto"
+ ],
+ "movil": [
+  "Anilla oscilante y palanca articulada"
+ ],
+ "agarre": "Una mano a media altura del bote, sin apoyo",
+ "triangulos_totales": {
+  "2": 1460,
+  "1": 3810,
+  "0": 9460
+ },
+ "moviles": [
+  "palanca",
+  "anilla"
+ ],
+ "anclas": [
+  "fuerte",
+  "base"
+ ],
+ "pivotes_mm": {
+  "anilla": [
+   -10.8,
+   70.5,
+   12.0
+  ],
+  "palanca": [
+   16.2,
+   75.0,
+   0.0
+  ]
+ }
+}

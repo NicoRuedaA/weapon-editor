@@ -1,0 +1,76 @@
+{
+ "cod": "FU05",
+ "nombre": "FN FAL 50.00",
+ "clase": "fusil",
+ "pais": "Bélgica",
+ "anios": "1953–1988",
+ "quien_la_lleva": "Colección histórica de fusiles europeos",
+ "largo_mm": 1090,
+ "peso_g": 4250,
+ "rasgos": [
+  "Guardamanos que se estrecha hacia la boca",
+  "Asa lateral de transporte arqueada",
+  "Cargador recto y ancho",
+  "Culata fija con cuello cóncavo",
+  "Punto de mira entre dos aletas"
+ ],
+ "materiales": [
+  "acero pavonado",
+  "polímero negro",
+  "goma"
+ ],
+ "triangulos_totales": {
+  "2": 3600,
+  "1": 11500,
+  "0": 47362
+ },
+ "moviles": [
+  "cerrojo",
+  "seguro",
+  "gatillo",
+  "pieza_cargador",
+  "asa_transporte"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 54.0,
+  "alto": 230.654,
+  "largo": 1089.565
+ },
+ "pivotes_mm": {
+  "cerrojo": [
+   -14.0,
+   98.0,
+   160.0
+  ],
+  "seguro": [
+   20.0,
+   69.0,
+   -24.0
+  ],
+  "gatillo": [
+   0.0,
+   44.0,
+   69.0
+  ],
+  "pieza_cargador": [
+   0.0,
+   59.0,
+   164.0
+  ],
+  "asa_transporte": [
+   19.0,
+   80.0,
+   221.0
+  ]
+ }
+}

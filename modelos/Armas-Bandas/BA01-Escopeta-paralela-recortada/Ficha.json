@@ -1,0 +1,83 @@
+{
+ "cod": "BA01",
+ "nombre": "Escopeta paralela recortada",
+ "clase": "banda",
+ "pais": "Italia",
+ "anios": "Siglo XX",
+ "quien_la_lleva": "Lola la Grúa, conductora de la banda del polígono",
+ "largo_mm": 510,
+ "alto_mm": 145,
+ "ancho_mm": 54,
+ "peso_g": 2150,
+ "rasgos": [
+  "Dos cañones cortos en paralelo, báscula redondeada y dos gatillos bajo un solo arco",
+  "Guardamanos de nogal estrecho y puño curvo sin apoyo de hombro",
+  "La cinta granate del puño tiene una vuelta suelta. En la madera queda un arañazo con pintura amarilla de la grúa.",
+  "Cotas y peso estimados para el juego. La referencia solo orienta la forma."
+ ],
+ "materiales": [
+  "Acero pavonado casi negro",
+  "Nogal pardo con el barniz cuarteado",
+  "Cinta de tela granate"
+ ],
+ "movil": [
+  "Cañones y guardamanos basculantes en conjunto",
+  "Llave superior y dos gatillos"
+ ],
+ "agarre": "Derecha en el puño e izquierda bajo el guardamanos, sin apoyo de hombro",
+ "triangulos_totales": {
+  "2": 3580,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "báscula",
+  "gatillo",
+  "gatillo_trasero",
+  "cerrojo",
+  "seguro"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "boca_segunda",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 54.066,
+  "alto": 143.184,
+  "largo": 510.0
+ },
+ "pivotes_mm": {
+  "báscula": [
+   0.0,
+   10.0,
+   137.0
+  ],
+  "gatillo": [
+   0.0,
+   -9.0,
+   57.0
+  ],
+  "gatillo_trasero": [
+   0.0,
+   -10.0,
+   44.0
+  ],
+  "cerrojo": [
+   0.0,
+   43.0,
+   73.0
+  ],
+  "seguro": [
+   0.0,
+   -12.0,
+   30.0
+  ]
+ }
+}

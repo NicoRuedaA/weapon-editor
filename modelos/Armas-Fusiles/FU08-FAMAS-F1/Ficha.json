@@ -1,0 +1,78 @@
+{
+ "cod": "FU08",
+ "nombre": "FAMAS F1",
+ "clase": "fusil",
+ "pais": "Francia",
+ "anios": "1975–2000",
+ "quien_la_lleva": "Exposición de armamento europeo",
+ "largo_mm": 757,
+ "peso_g": 3610,
+ "rasgos": [
+  "Asa alta con largo hueco rectangular",
+  "Patas del bípode a los lados del cuerpo",
+  "Cargador recto tras la empuñadura",
+  "Culata ancha con carrillera oscura",
+  "Guardamonte pequeño separado del puño"
+ ],
+ "materiales": [
+  "polímero negro",
+  "acero fosfatado",
+  "aluminio",
+  "goma"
+ ],
+ "triangulos_totales": {
+  "2": 3600,
+  "1": 11500,
+  "0": 39934
+ },
+ "moviles": [
+  "cerrojo",
+  "gatillo",
+  "seguro",
+  "pieza_cargador",
+  "bípode_plegado"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa",
+  "apoyo_bipode"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 69.0,
+  "alto": 261.84,
+  "largo": 757.0
+ },
+ "pivotes_mm": {
+  "cerrojo": [
+   -20.0,
+   95.0,
+   -135.0
+  ],
+  "gatillo": [
+   0.0,
+   48.0,
+   62.0
+  ],
+  "seguro": [
+   -7.0,
+   40.0,
+   95.0
+  ],
+  "pieza_cargador": [
+   0.0,
+   23.0,
+   -131.0
+  ],
+  "bípode_plegado": [
+   0.0,
+   112.0,
+   280.0
+  ]
+ }
+}

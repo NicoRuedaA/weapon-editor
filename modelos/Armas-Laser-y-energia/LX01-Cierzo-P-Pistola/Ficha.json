@@ -1,0 +1,65 @@
+{
+ "cod": "LX01",
+ "nombre": "Cierzo P · Pistola",
+ "clase": "energía",
+ "pais": "España",
+ "anios": "Actualidad ficticia",
+ "quien_la_lleva": "Personal de la empresa ficticia Óptica del Jalón",
+ "largo_mm": 228,
+ "alto_mm": 156,
+ "ancho_mm": 44,
+ "peso_g": 1080,
+ "rasgos": [
+  "El lomo bajo termina en dos miras romas",
+  "La carcasa de grafito sobresale por detrás del puño inclinado y deja a la vista un pequeño talón de goma",
+  "Una placa de aluminio gris verdoso, sujeta por tornillos oscuros, recorre el costado hasta las aletas del disipador",
+  "Por debajo asoma un cable de funda ocre apagado",
+  "El guardamonte se estrecha en las esquinas y la cacha negra pierde grano donde roza la palma",
+  "Una raya ámbar corta ilumina el lateral",
+  "En el morro, un aro de acero rodea un disco de luz blanca."
+ ],
+ "materiales": [
+  "Aluminio gris oliva",
+  "polímero negro gastado",
+  "acero satinado",
+  "goma"
+ ],
+ "movil": [
+  "Gatillo y tapa del talón",
+  "Franja ámbar lateral y origen del haz en el disco blanco frontal"
+ ],
+ "agarre": "Derecha en la cacha, izquierda sobre los dedos, ojo tras el alza, sin hombro",
+ "triangulos_totales": {
+  "2": 4127,
+  "1": 12556,
+  "0": 50112
+ },
+ "moviles": [
+  "gatillo",
+  "pieza_cargador"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "boca",
+  "salida_haz",
+  "ojo"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 44.2,
+  "alto": 154.0,
+  "largo": 227.898
+ },
+ "pivotes_mm": {
+  "gatillo": [
+   0.0,
+   54.0,
+   40.0
+  ],
+  "pieza_cargador": [
+   0.0,
+   -48.0,
+   -33.0
+  ]
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "cod": "FU07",
+ "nombre": "FN SCAR-H",
+ "clase": "fusil",
+ "pais": "Bélgica",
+ "anios": "2004",
+ "quien_la_lleva": "Unidad especial de ficción",
+ "largo_mm": 965,
+ "peso_g": 3580,
+ "rasgos": [
+  "Culata voluminosa con carrillera elevada",
+  "Bisagra posterior de gran tamaño",
+  "Cajón superior color bronce",
+  "Cargador metálico casi rectangular",
+  "Carriles laterales cortos en el extremo delantero"
+ ],
+ "materiales": [
+  "aluminio anodizado color bronce",
+  "polímero arena",
+  "acero",
+  "goma"
+ ],
+ "triangulos_totales": {
+  "2": 3599,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "culata",
+  "cantonera",
+  "cerrojo",
+  "seguro",
+  "gatillo",
+  "pieza_cargador"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 79.074,
+  "alto": 207.002,
+  "largo": 964.62
+ },
+ "pivotes_mm": {
+  "culata": [
+   24.0,
+   92.0,
+   -68.0
+  ],
+  "cantonera": [
+   0.0,
+   100.0,
+   -155.0
+  ],
+  "cerrojo": [
+   -23.0,
+   109.0,
+   201.0
+  ],
+  "seguro": [
+   -20.0,
+   79.0,
+   33.0
+  ],
+  "gatillo": [
+   0.0,
+   51.0,
+   73.0
+  ],
+  "pieza_cargador": [
+   0.0,
+   40.0,
+   152.0
+  ]
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "cod": "FU01",
+ "nombre": "Heckler & Koch G36",
+ "clase": "fusil",
+ "pais": "Alemania",
+ "anios": "1996",
+ "quien_la_lleva": "Ejército de Tierra, con la variante española G36E como referencia de dotación",
+ "largo_mm": 999,
+ "alto_mm": 320,
+ "ancho_mm": 64,
+ "peso_g": 3630,
+ "rasgos": [
+  "Culata abierta triangular",
+  "Asa larga con óptica elevada",
+  "Guardamanos con hileras de ventilación",
+  "Cargador curvo translúcido",
+  "Cañón largo visible delante del guardamanos"
+ ],
+ "materiales": [
+  "polímero reforzado negro",
+  "polímero translúcido",
+  "acero",
+  "vidrio óptico"
+ ],
+ "triangulos_totales": {
+  "2": 4300,
+  "1": 12698,
+  "0": 48000
+ },
+ "moviles": [
+  "culata",
+  "cerrojo",
+  "seguro",
+  "gatillo",
+  "pieza_cargador"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 63.907,
+  "alto": 319.37,
+  "largo": 999.0
+ }
+}

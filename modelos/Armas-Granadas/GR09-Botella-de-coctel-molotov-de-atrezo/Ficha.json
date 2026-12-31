@@ -1,0 +1,37 @@
+{
+ "cod": "GR09",
+ "nombre": "Botella de cóctel molotov de atrezo",
+ "clase": "granada",
+ "pais": "España",
+ "anios": "Actualidad",
+ "quien_la_lleva": "Pandilla callejera",
+ "alto_mm": 310,
+ "ancho_mm": 76,
+ "peso_g": 450,
+ "rasgos": [
+  "Botella verde de hombros redondos",
+  "Cuello largo con labio grueso",
+  "Trapo crudo de punta deshilachada",
+  "Cotas y peso de diseño para el juego"
+ ],
+ "materiales": [
+  "Vidrio verdoso rayado en la base",
+  "Algodón desvaído"
+ ],
+ "movil": [
+  "Trapo flexible con balanceo independiente"
+ ],
+ "agarre": "Una mano en el cuerpo de la botella, base plana al dejarla en el suelo",
+ "triangulos_totales": {
+  "2": 1455,
+  "1": 3810,
+  "0": 9460
+ },
+ "moviles": [
+  "trapo"
+ ],
+ "anclas": [
+  "fuerte",
+  "base"
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "cod": "RE03",
+ "nombre": "Smith & Wesson Model 36 Chiefs Special de 2 pulgadas",
+ "clase": "revolver",
+ "pais": "Estados Unidos",
+ "anios": "1950 (Chiefs Special)",
+ "quien_la_lleva": "Delincuencia callejera del juego",
+ "largo_mm": 158,
+ "peso_g": 550,
+ "rasgos": [
+  "Cañón muy corto",
+  "Tambor compacto de cinco plazas",
+  "Martillo pequeño expuesto",
+  "Empuñadura de talón redondeado",
+  "Varilla corta al descubierto"
+ ],
+ "materiales": [
+  "Acero pavonado",
+  "madera picada"
+ ],
+ "triangulos_totales": {
+  "2": 3200,
+  "1": 10500,
+  "0": 48000
+ },
+ "moviles": [
+  "gatillo",
+  "martillo",
+  "cerrojo",
+  "grúa",
+  "pieza_cargador"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 32.443,
+  "alto": 104.504,
+  "largo": 158.072
+ }
+}

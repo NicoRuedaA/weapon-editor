@@ -1,0 +1,79 @@
+{
+ "cod": "LX03",
+ "nombre": "Cierzo F · Fusil",
+ "clase": "energía",
+ "pais": "España",
+ "anios": "Actualidad ficticia",
+ "quien_la_lleva": "Personal de la empresa ficticia Óptica del Jalón",
+ "largo_mm": 824,
+ "alto_mm": 243,
+ "ancho_mm": 76,
+ "peso_g": 3980,
+ "rasgos": [
+  "El perfil sube desde una cantonera negra hasta una carrillera larga sobre una culata abierta",
+  "El cuerpo central, de aluminio gris oliva, tiene la arista inferior mordida por un guardamonte ancho",
+  "Delante del puño cae una caja oblicua con una suela de goma",
+  "Un guardamanos bajo de polímero gastado acompaña la hilera de aletas hasta el cuello metálico del frontal",
+  "El visor corto se alza sobre una base estrecha",
+  "Hay tornillos de cabeza oscura, un cable ocre combado y una línea de luz ámbar en la placa lateral",
+  "La lente blanca queda hundida entre dos rebordes concéntricos."
+ ],
+ "materiales": [
+  "Aluminio gris oliva",
+  "polímero negro gastado",
+  "acero satinado",
+  "goma"
+ ],
+ "movil": [
+  "Gatillo, tapa inferior, carrillera y cantonera",
+  "Franja ámbar lateral y origen del haz en el disco blanco frontal"
+ ],
+ "agarre": "Derecha en el puño, izquierda bajo el guardamanos, hombro en cantonera y ojo tras visor",
+ "triangulos_totales": {
+  "2": 4015,
+  "1": 12556,
+  "0": 50112
+ },
+ "moviles": [
+  "gatillo",
+  "carrillera",
+  "cantonera",
+  "pieza_cargador"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "boca",
+  "salida_haz",
+  "ojo",
+  "culata",
+  "hombro"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 75.933,
+  "alto": 242.928,
+  "largo": 823.883
+ },
+ "pivotes_mm": {
+  "gatillo": [
+   0.0,
+   64.0,
+   72.0
+  ],
+  "carrillera": [
+   0.0,
+   107.0,
+   -179.0
+  ],
+  "cantonera": [
+   0.0,
+   62.0,
+   -293.0
+  ],
+  "pieza_cargador": [
+   0.0,
+   -16.0,
+   137.0
+  ]
+ }
+}

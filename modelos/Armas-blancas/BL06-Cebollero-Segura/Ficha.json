@@ -1,0 +1,37 @@
+{
+ "cod": "BL06",
+ "nombre": "Cebollero Segura",
+ "clase": "blanca",
+ "pais": "España",
+ "quien_la_lleva": "Personal de cocina y civiles en escenas domésticas",
+ "largo_mm": 323,
+ "peso_g": 244,
+ "rasgos": [
+  "Hoja triangular alta en el talón",
+  "Filo continuo sin alveolos",
+  "Lomo descendente hacia la punta",
+  "Cachas negras con remaches claros",
+  "Espiga visible entre las cachas"
+ ],
+ "materiales": [
+  "Acero inoxidable",
+  "Polioximetileno"
+ ],
+ "diseno_propio": true,
+ "triangulos_totales": {
+  "2": 3600,
+  "1": 11500,
+  "0": 23542
+ },
+ "moviles": [],
+ "anclas": [
+  "fuerte",
+  "punta"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 19.62,
+  "alto": 46.916,
+  "largo": 323.0
+ },
+ "pivotes_mm": {}
+}

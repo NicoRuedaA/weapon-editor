@@ -1,0 +1,66 @@
+{
+ "cod": "GR10",
+ "nombre": "M18A1 Claymore",
+ "clase": "granada",
+ "pais": "Estados Unidos",
+ "anios": "Década de 1960",
+ "quien_la_lleva": "Armero del cuartel",
+ "largo_mm": 216,
+ "alto_mm": 124,
+ "ancho_mm": 38,
+ "peso_g": 1600,
+ "rasgos": [
+  "Panel rectangular curvado con esquinas romas",
+  "Dos pares de patas finas en tijera",
+  "Pequeños salientes sobre el borde superior",
+  "Cotas del cuerpo con fondo de 38 mm"
+ ],
+ "materiales": [
+  "Plástico oliva de grano fino",
+  "Varillas oscuras con tierra en las puntas"
+ ],
+ "movil": [
+  "Pares de patas articulados"
+ ],
+ "agarre": "Manos en los bordes laterales para transporte, patas al suelo",
+ "triangulos_totales": {
+  "2": 1460,
+  "1": 3808,
+  "0": 9460
+ },
+ "moviles": [
+  "izquierda_delantera",
+  "izquierda_trasera",
+  "derecha_delantera",
+  "derecha_trasera"
+ ],
+ "anclas": [
+  "fuerte",
+  "base",
+  "suelo",
+  "apoyo",
+  "ojo"
+ ],
+ "pivotes_mm": {
+  "derecha_delantera": [
+   53.02,
+   -55.4,
+   3.056
+  ],
+  "derecha_trasera": [
+   56.98,
+   -55.4,
+   3.056
+  ],
+  "izquierda_delantera": [
+   -56.98,
+   -55.4,
+   3.056
+  ],
+  "izquierda_trasera": [
+   -53.02,
+   -55.4,
+   3.056
+  ]
+ }
+}

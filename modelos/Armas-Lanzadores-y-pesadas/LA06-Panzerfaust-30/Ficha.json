@@ -1,0 +1,68 @@
+{
+ "cod": "LA06",
+ "nombre": "Panzerfaust 30 (grande)",
+ "clase": "lanzador",
+ "pais": "Alemania",
+ "anios": "1943",
+ "quien_la_lleva": "Museo militar",
+ "largo_mm": 1045,
+ "peso_g": 5100,
+ "rasgos": [
+  "Cabeza de pera con punta roma",
+  "Tubo fino sin empuñaduras",
+  "Alza de chapa alta y perforada"
+ ],
+ "materiales": [
+  "Chapa ocre mate con rozaduras oscuras",
+  "Acero ennegrecido"
+ ],
+ "movil": [
+  "Alza abatible y cabeza independiente"
+ ],
+ "agarre": "Ambas manos rodean el tubo a distinta altura, bajo el brazo",
+ "triangulos_totales": {
+  "2": 3600,
+  "1": 11500,
+  "0": 43856
+ },
+ "moviles": [
+  "cohete",
+  "gatillo",
+  "cerrojo",
+  "pieza_cargador"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "hombro",
+  "boca",
+  "humo",
+  "expulsion",
+  "ojo",
+  "correa",
+  "cargador"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 134.0,
+  "alto": 134.0,
+  "largo": 1045.0
+ },
+ "pivotes_mm": {
+  "cohete": [
+   0.0,
+   0.0,
+   243.0
+  ],
+  "gatillo": [
+   0.0,
+   33.0,
+   58.0
+  ],
+  "cerrojo": [
+   0.0,
+   33.0,
+   78.0
+  ]
+ }
+}

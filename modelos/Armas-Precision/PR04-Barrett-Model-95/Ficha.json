@@ -1,0 +1,108 @@
+{
+ "cod": "PR04",
+ "nombre": "Barrett Model 95",
+ "clase": "precision",
+ "pais": "Estados Unidos",
+ "anios": "Desde 1995",
+ "quien_la_lleva": "Tirador de precisión del Ejército de Tierra",
+ "largo_mm": 1143,
+ "peso_g": 10700,
+ "rasgos": [
+  "Cargador por detrás del pistolete",
+  "Cajón alto de caras planas",
+  "Freno de boca ancho con tres aberturas laterales por lado",
+  "Cañón largo acanalado",
+  "Bípode con patas muy separadas"
+ ],
+ "materiales": [
+  "Acero fosfatado",
+  "Polímero negro",
+  "Goma"
+ ],
+ "triangulos_totales": {
+  "2": 3486,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "culata",
+  "gatillo",
+  "seguro",
+  "cerrojo",
+  "pieza_cargador",
+  "bípode",
+  "pata_izquierda",
+  "pata_derecha",
+  "rueda_superior",
+  "rueda_lateral"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "hombro",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa",
+  "apoyo_bipode",
+  "ojo"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 224.0,
+  "alto": 363.485,
+  "largo": 1143.003
+ },
+ "pivotes_mm": {
+  "culata": [
+   0.0,
+   100.0,
+   -336.0
+  ],
+  "gatillo": [
+   0.0,
+   51.0,
+   64.0
+  ],
+  "seguro": [
+   -29.0,
+   67.0,
+   28.0
+  ],
+  "cerrojo": [
+   -32.0,
+   93.0,
+   -82.0
+  ],
+  "pieza_cargador": [
+   0.0,
+   62.0,
+   -130.0
+  ],
+  "bípode": [
+   0.0,
+   79.0,
+   307.0
+  ],
+  "pata_izquierda": [
+   42.0,
+   58.0,
+   307.0
+  ],
+  "pata_derecha": [
+   -42.0,
+   58.0,
+   307.0
+  ],
+  "rueda_superior": [
+   0.0,
+   205.0,
+   100.0
+  ],
+  "rueda_lateral": [
+   -19.0,
+   186.0,
+   100.0
+  ]
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "cod": "AM06",
+ "nombre": "DShK modelo 1938",
+ "clase": "ametralladora",
+ "pais": "Unión Soviética",
+ "anios": "1938",
+ "quien_la_lleva": "Depósito de material histórico",
+ "largo_mm": 1625,
+ "peso_g": 34000,
+ "rasgos": [
+  "Tubo largo con aletas transversales",
+  "Remate de boca muy ancho",
+  "Trípode alto, caja lateral y mira antiaérea de dos aros",
+  "Cotas y peso sin afuste"
+ ],
+ "materiales": [
+  "Acero ennegrecido",
+  "Chapa verde gastada en los bordes",
+  "Madera oscura en las asas"
+ ],
+ "movil": [
+  "Cuna orientable, alza, mira, tapa, cerrojo, gatillo, caja y patas"
+ ],
+ "agarre": "Ambas manos en las asas traseras, apoyo en las tres zapatas",
+ "triangulos_totales": {
+  "2": 3127,
+  "1": 10500,
+  "0": 48000
+ },
+ "moviles": [
+  "trípode",
+  "cuna",
+  "armazón",
+  "tapa",
+  "pieza_cargador",
+  "cerrojo",
+  "gatillo",
+  "alza",
+  "mira",
+  "pata_1",
+  "pata_2",
+  "pata_3"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "ojo",
+  "culata",
+  "afuste",
+  "suelo",
+  "correa",
+  "cargador",
+  "boca",
+  "expulsion"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 1508.0,
+  "alto": 1269.964,
+  "largo": 1649.849
+ },
+ "pivotes_mm": {
+  "trípode": [
+   0.0,
+   -988.0,
+   555.0
+  ],
+  "cuna": [
+   0.0,
+   -162.0,
+   555.0
+  ],
+  "armazón": [
+   0.0,
+   -53.0,
+   550.0
+  ],
+  "tapa": [
+   0.0,
+   95.0,
+   663.0
+  ],
+  "pieza_cargador": [
+   219.0,
+   54.0,
+   545.0
+  ],
+  "cerrojo": [
+   -80.0,
+   -10.0,
+   270.0
+  ],
+  "gatillo": [
+   0.0,
+   36.0,
+   29.0
+  ],
+  "alza": [
+   0.0,
+   128.0,
+   278.0
+  ],
+  "mira": [
+   0.0,
+   73.0,
+   1211.0
+  ],
+  "pata_1": [
+   0.0,
+   -232.0,
+   619.0
+  ],
+  "pata_2": [
+   -51.0,
+   -232.0,
+   514.0
+  ],
+  "pata_3": [
+   51.0,
+   -232.0,
+   514.0
+  ]
+ }
+}

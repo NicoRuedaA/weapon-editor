@@ -1,0 +1,53 @@
+{
+ "cod": "BA07",
+ "nombre": "Catana barata de pared",
+ "clase": "banda",
+ "pais": "España",
+ "anios": "Actualidad",
+ "quien_la_lleva": "Santi el Friki, vecino del bloque de los recreativos",
+ "largo_mm": 995,
+ "alto_mm": 95,
+ "ancho_mm": 78,
+ "peso_g": 950,
+ "rasgos": [
+  "Hoja de curva suave y brillo uniforme, guarda redonda lisa y trenzado de rombos irregulares",
+  "En la vaina negra quedan dos franjas mates de los ganchos de pared y un desconchón rojo en la punta.",
+  "Cotas sin vaina. La foto histórica orienta solo la silueta.",
+  "Cotas y peso estimados para el juego. La referencia solo orienta la forma."
+ ],
+ "materiales": [
+  "Metal pulido",
+  "Guarda de metal pintado",
+  "Cordón sintético rojo",
+  "Vaina lacada en negro"
+ ],
+ "movil": [
+  "Hoja y empuñadura solidarias, vaina independiente"
+ ],
+ "agarre": "Derecha junto a la guarda e izquierda al extremo del puño",
+ "triangulos_totales": {
+  "2": 3600,
+  "1": 11498,
+  "0": 42724
+ },
+ "moviles": [
+  "vaina"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "punta"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 78.0,
+  "alto": 158.242,
+  "largo": 995.0
+ },
+ "pivotes_mm": {
+  "vaina": [
+   0.0,
+   -96.0,
+   60.0
+  ]
+ }
+}

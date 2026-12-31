@@ -1,0 +1,48 @@
+{
+ "cod": "ES01",
+ "nombre": "Remington Model 870 Wingmaster (26927)",
+ "clase": "escopeta",
+ "pais": "Estados Unidos",
+ "anios": "Desde 1950 (familia 870)",
+ "quien_la_lleva": "Cazador de menor",
+ "largo_mm": 1232,
+ "peso_g": 3175,
+ "rasgos": [
+  "Culata de nogal con garganta curva",
+  "Corredera de madera alargada con picado",
+  "Banda ventilada estrecha sobre el cañón",
+  "Depósito tubular corto con tapón redondo",
+  "Cajón pulido con ventana derecha redondeada"
+ ],
+ "materiales": [
+  "Nogal americano barnizado",
+  "Acero pavonado brillante",
+  "Goma"
+ ],
+ "triangulos_totales": {
+  "2": 2510,
+  "1": 8100,
+  "0": 31500
+ },
+ "moviles": [
+  "corredera",
+  "cerrojo",
+  "gatillo",
+  "seguro"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 46.525,
+  "alto": 184.02,
+  "largo": 1232.182
+ }
+}

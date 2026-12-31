@@ -1,0 +1,37 @@
+{
+ "cod": "GR03",
+ "nombre": "F-1 soviética",
+ "clase": "granada",
+ "pais": "Unión Soviética",
+ "anios": "Década de 1920",
+ "quien_la_lleva": "Depósito histórico",
+ "alto_mm": 130,
+ "ancho_mm": 55,
+ "peso_g": 600,
+ "rasgos": [
+  "Cuerpo rechoncho de gajos profundos",
+  "Cuello metálico alto y estrecho",
+  "Palanca doblada con separación visible"
+ ],
+ "materiales": [
+  "Fundición verde oscura con crestas peladas",
+  "Metal gris claro"
+ ],
+ "movil": [
+  "Anilla oscilante y palanca separable"
+ ],
+ "agarre": "Una mano en el cuerpo abombado, sin apoyo",
+ "triangulos_totales": {
+  "2": 1460,
+  "1": 3808,
+  "0": 9460
+ },
+ "moviles": [
+  "palanca",
+  "anilla"
+ ],
+ "anclas": [
+  "fuerte",
+  "base"
+ ]
+}

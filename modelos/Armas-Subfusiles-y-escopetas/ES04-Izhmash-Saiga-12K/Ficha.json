@@ -1,0 +1,75 @@
+{
+ "cod": "ES04",
+ "nombre": "Izhmash Saiga-12K (culata abierta)",
+ "clase": "escopeta",
+ "pais": "Rusia",
+ "anios": "Década de 1990 (familia Saiga-12)",
+ "quien_la_lleva": "Banda dedicada al tráfico de armas en la ficción",
+ "largo_mm": 910,
+ "peso_g": 3500,
+ "rasgos": [
+  "Cargador de caja ancho y curvado",
+  "Tapa superior abombada",
+  "Palanca lateral larga de chapa",
+  "Culata maciza con bisagra",
+  "Guardamanos corto de fondo curvo"
+ ],
+ "materiales": [
+  "Acero ennegrecido",
+  "Polímero negro"
+ ],
+ "triangulos_totales": {
+  "2": 3580,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "gatillo",
+  "cerrojo",
+  "seguro",
+  "pieza_cargador",
+  "culata"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 69.001,
+  "alto": 329.679,
+  "largo": 910.0
+ },
+ "pivotes_mm": {
+  "gatillo": [
+   0.0,
+   54.0,
+   76.0
+  ],
+  "cerrojo": [
+   0.0,
+   96.0,
+   164.0
+  ],
+  "seguro": [
+   0.0,
+   72.0,
+   21.0
+  ],
+  "pieza_cargador": [
+   0.0,
+   36.0,
+   155.0
+  ],
+  "culata": [
+   20.0,
+   68.0,
+   -40.0
+  ]
+ }
+}

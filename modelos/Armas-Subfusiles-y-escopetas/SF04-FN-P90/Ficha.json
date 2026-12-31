@@ -1,0 +1,74 @@
+{
+ "cod": "SF04",
+ "nombre": "FN P90",
+ "clase": "subfusil",
+ "pais": "Bélgica",
+ "anios": "1990",
+ "quien_la_lleva": "Equipo especial de ficción",
+ "largo_mm": 505,
+ "alto_mm": 210,
+ "ancho_mm": 55,
+ "peso_g": 2600,
+ "rasgos": [
+  "Cargador horizontal translúcido encima del cuerpo",
+  "Dos grandes huecos para las manos",
+  "Culata integrada y redonda",
+  "Visor elevado sobre puente corto",
+  "Boca apenas saliente"
+ ],
+ "materiales": [
+  "polímero negro",
+  "polímero translúcido ámbar",
+  "acero",
+  "aluminio",
+  "vidrio óptico"
+ ],
+ "triangulos_totales": {
+  "2": 3556,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "cerrojo",
+  "gatillo",
+  "seguro",
+  "pieza_cargador"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 55.007,
+  "alto": 210.618,
+  "largo": 505.0
+ },
+ "pivotes_mm": {
+  "cerrojo": [
+   0.0,
+   43.12,
+   122.06
+  ],
+  "gatillo": [
+   0.0,
+   12.76,
+   35.29
+  ],
+  "seguro": [
+   0.0,
+   -6.68,
+   43.38
+  ],
+  "pieza_cargador": [
+   0.0,
+   77.14,
+   123.21
+  ]
+ }
+}

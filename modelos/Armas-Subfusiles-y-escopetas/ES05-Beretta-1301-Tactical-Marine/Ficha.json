@@ -1,0 +1,63 @@
+{
+ "cod": "ES05",
+ "nombre": "Beretta 1301 Tactical Marine",
+ "clase": "escopeta",
+ "pais": "Italia",
+ "anios": "Década de 2010",
+ "quien_la_lleva": "Cazadora o tiradora deportiva",
+ "largo_mm": 959,
+ "peso_g": 2863,
+ "rasgos": [
+  "Alza protegida",
+  "Carril negro",
+  "Guardamanos largo",
+  "Cajón claro",
+  "Cantonera curva"
+ ],
+ "materiales": [
+  "Aluminio y acero plata",
+  "Polímero negro"
+ ],
+ "triangulos_totales": {
+  "2": 3600,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "gatillo",
+  "cerrojo",
+  "seguro"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 67.274,
+  "alto": 206.0,
+  "largo": 958.819
+ },
+ "pivotes_mm": {
+  "gatillo": [
+   0.0,
+   -3.0,
+   78.0
+  ],
+  "cerrojo": [
+   0.0,
+   43.0,
+   198.0
+  ],
+  "seguro": [
+   0.0,
+   -4.0,
+   111.0
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "cod": "GR05",
+ "nombre": "Stielhandgranate 24 (M24)",
+ "clase": "granada",
+ "pais": "Alemania",
+ "anios": "1924",
+ "quien_la_lleva": "Museo militar",
+ "largo_mm": 356,
+ "ancho_mm": 60,
+ "peso_g": 480,
+ "rasgos": [
+  "Cabeza cilíndrica de bordes enrollados",
+  "Mango largo de cintura suave",
+  "Casquillo corto en el pie"
+ ],
+ "materiales": [
+  "Madera parda con veta longitudinal y agarre oscurecido",
+  "Chapa verde mate"
+ ],
+ "movil": [
+  "Conjunto rígido sin articulaciones visibles"
+ ],
+ "agarre": "Una mano en el centro del mango, sin apoyo",
+ "triangulos_totales": {
+  "2": 1460,
+  "1": 3810,
+  "0": 9460
+ },
+ "moviles": [],
+ "anclas": [
+  "fuerte",
+  "base"
+ ]
+}

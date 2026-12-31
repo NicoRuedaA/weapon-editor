@@ -1,0 +1,75 @@
+{
+ "cod": "SF02",
+ "nombre": "Star Z-84 corto",
+ "clase": "subfusil",
+ "pais": "España",
+ "anios": "1984",
+ "quien_la_lleva": "Guardia Civil de época y colección policial",
+ "largo_mm": 615,
+ "peso_g": 3100,
+ "rasgos": [
+  "Cuerpo rectangular bajo",
+  "Guardamonte muy amplio",
+  "Cargador en la empuñadura",
+  "Culata de varillas plegada hacia arriba",
+  "Boca corta apenas saliente"
+ ],
+ "materiales": [
+  "acero estampado",
+  "polímero negro"
+ ],
+ "triangulos_totales": {
+  "2": 3598,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "cerrojo",
+  "gatillo",
+  "seguro",
+  "pieza_cargador",
+  "culata"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 74.349,
+  "alto": 167.668,
+  "largo": 614.784
+ },
+ "pivotes_mm": {
+  "cerrojo": [
+   0.0,
+   49.28,
+   150.46
+  ],
+  "gatillo": [
+   0.0,
+   36.14,
+   47.96
+  ],
+  "seguro": [
+   0.0,
+   52.56,
+   -108.41
+  ],
+  "pieza_cargador": [
+   0.0,
+   -38.77,
+   -5.26
+  ],
+  "culata": [
+   0.0,
+   58.48,
+   -134.04
+  ]
+ }
+}

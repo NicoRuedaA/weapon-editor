@@ -1,0 +1,75 @@
+{
+ "cod": "LA07",
+ "nombre": "Panzerfaust 3",
+ "clase": "lanzador",
+ "pais": "Alemania",
+ "anios": "Década de 1990",
+ "quien_la_lleva": "Armero del cuartel",
+ "largo_mm": 1200,
+ "peso_g": 15200,
+ "rasgos": [
+  "Frente bulboso con espiga estrecha",
+  "Óptica larga sobre puente",
+  "Apoyo trasero angular y dos puños separados"
+ ],
+ "materiales": [
+  "Metal oliva oscuro",
+  "Polímero negro satinado por el roce",
+  "Vidrio ahumado"
+ ],
+ "movil": [
+  "Puño delantero plegable, correa y pieza frontal separable"
+ ],
+ "agarre": "Derecha en el puño principal, izquierda en el delantero y apoyo al hombro",
+ "triangulos_totales": {
+  "2": 3600,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "cohete",
+  "puño_trasero",
+  "gatillo",
+  "puño_delantero",
+  "pieza_cargador"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "hombro",
+  "boca",
+  "humo",
+  "expulsion",
+  "ojo",
+  "correa",
+  "cargador"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 153.416,
+  "alto": 274.802,
+  "largo": 1199.993
+ },
+ "pivotes_mm": {
+  "cohete": [
+   0.0,
+   71.0,
+   475.0
+  ],
+  "puño_trasero": [
+   0.0,
+   38.0,
+   27.0
+  ],
+  "gatillo": [
+   0.0,
+   30.0,
+   48.0
+  ],
+  "puño_delantero": [
+   0.0,
+   33.0,
+   391.0
+  ]
+ }
+}

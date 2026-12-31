@@ -1,0 +1,92 @@
+{
+ "cod": "LA08",
+ "nombre": "M72A2 LAW",
+ "clase": "lanzador",
+ "pais": "Estados Unidos",
+ "anios": "Década de 1960",
+ "quien_la_lleva": "Mercado negro",
+ "largo_mm": 881,
+ "peso_g": 2500,
+ "rasgos": [
+  "Dos tubos concéntricos de distinto tono",
+  "Cubierta dorsal estrecha",
+  "Tapas circulares y alzas rectangulares",
+  "881 mm desplegado y 630 mm recogido"
+ ],
+ "materiales": [
+  "Fibra verde oliva con arañazos finos",
+  "Metal gris",
+  "Cincha de lona"
+ ],
+ "movil": [
+  "Tramo telescópico, tapas, miras abatibles y cincha"
+ ],
+ "agarre": "Derecha sobre el lomo, izquierda bajo el extremo delantero y tubo al hombro",
+ "triangulos_totales": {
+  "2": 3600,
+  "1": 11500,
+  "0": 39910
+ },
+ "moviles": [
+  "gatillo",
+  "tubo_interior",
+  "tapa_trasera",
+  "tapa_delantera",
+  "mira_delantera",
+  "cerrojo",
+  "apoyo_abatible"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "hombro",
+  "boca",
+  "humo",
+  "expulsion",
+  "ojo",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 110.408,
+  "alto": 295.335,
+  "largo": 881.0
+ },
+ "pivotes_mm": {
+  "gatillo": [
+   0.0,
+   10.0,
+   -33.0
+  ],
+  "tubo_interior": [
+   0.0,
+   -52.0,
+   -176.0
+  ],
+  "tapa_trasera": [
+   0.0,
+   -13.0,
+   -415.0
+  ],
+  "tapa_delantera": [
+   0.0,
+   -6.0,
+   434.0
+  ],
+  "mira_delantera": [
+   0.0,
+   4.0,
+   416.0
+  ],
+  "cerrojo": [
+   0.0,
+   3.0,
+   -86.0
+  ],
+  "apoyo_abatible": [
+   0.0,
+   -97.0,
+   -144.0
+  ]
+ }
+}

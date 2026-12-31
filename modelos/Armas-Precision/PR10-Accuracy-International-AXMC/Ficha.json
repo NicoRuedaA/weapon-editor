@@ -1,0 +1,136 @@
+{
+ "cod": "PR10",
+ "nombre": "Accuracy International AXMC",
+ "clase": "precision",
+ "pais": "Reino Unido",
+ "anios": "Década de 2010",
+ "quien_la_lleva": "Unidad especial",
+ "largo_mm": 1280,
+ "peso_g": 6800,
+ "rasgos": [
+  "Celosía trasera",
+  "Bisagra circular",
+  "Guardamanos perforado",
+  "Silenciador grueso",
+  "Bípode abierto"
+ ],
+ "materiales": [
+  "Metal color tierra",
+  "polímero negro",
+  "goma gris"
+ ],
+ "movil": [
+  "Cerrojo manual, cargador, bisagra de culata, carrillera, cantonera y bípode",
+  "Tapas y ruedas del visor"
+ ],
+ "agarre": "Derecha en pistolete e izquierda en tramo inferior del tubo. Hombro en cantonera y ojo tras el ocular. Apoyo en bípode",
+ "triangulos_totales": {
+  "2": 3152,
+  "1": 11498,
+  "0": 48000
+ },
+ "moviles": [
+  "culata",
+  "cantonera",
+  "carrillera",
+  "cerrojo",
+  "seguro",
+  "gatillo",
+  "pieza_cargador",
+  "rueda_superior",
+  "rueda_lateral",
+  "bípode",
+  "pata_izquierda",
+  "pata_derecha",
+  "tapa_objetivo",
+  "tapa_ocular"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "hombro",
+  "culata",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa",
+  "ojo"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 309.051,
+  "alto": 422.854,
+  "largo": 1440.008
+ },
+ "pivotes_mm": {
+  "culata": [
+   0.0,
+   73.0,
+   -45.0
+  ],
+  "cantonera": [
+   0.0,
+   75.0,
+   -291.0
+  ],
+  "carrillera": [
+   0.0,
+   142.0,
+   -191.0
+  ],
+  "cerrojo": [
+   0.0,
+   129.0,
+   95.0
+  ],
+  "seguro": [
+   22.0,
+   126.0,
+   51.0
+  ],
+  "gatillo": [
+   0.0,
+   43.0,
+   73.0
+  ],
+  "pieza_cargador": [
+   0.0,
+   30.0,
+   171.0
+  ],
+  "rueda_superior": [
+   0.0,
+   257.0,
+   225.0
+  ],
+  "rueda_lateral": [
+   -30.0,
+   227.0,
+   225.0
+  ],
+  "bípode": [
+   0.0,
+   82.0,
+   610.0
+  ],
+  "pata_izquierda": [
+   31.0,
+   58.0,
+   610.0
+  ],
+  "pata_derecha": [
+   -31.0,
+   58.0,
+   610.0
+  ],
+  "tapa_objetivo": [
+   0.0,
+   264.0,
+   464.0
+  ],
+  "tapa_ocular": [
+   0.0,
+   259.0,
+   6.0
+  ]
+ }
+}

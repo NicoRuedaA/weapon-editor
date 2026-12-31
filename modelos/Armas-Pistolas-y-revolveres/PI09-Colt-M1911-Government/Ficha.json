@@ -1,0 +1,50 @@
+{
+ "cod": "PI09",
+ "nombre": "Colt M1911 Government",
+ "clase": "pistola",
+ "pais": "Estados Unidos",
+ "anios": "1911",
+ "quien_la_lleva": "Coleccionistas y tiradores de armas históricas",
+ "largo_mm": 216,
+ "peso_g": 1100,
+ "rasgos": [
+  "Corredera larga de techo redondeado",
+  "Gatillo de frente casi vertical",
+  "Seguro de empuñadura visible",
+  "Martillo de espolón largo",
+  "Cachas con rombos lisos alrededor de los tornillos"
+ ],
+ "materiales": [
+  "Acero pavonado",
+  "nogal picado"
+ ],
+ "triangulos_totales": {
+  "2": 3200,
+  "1": 10500,
+  "0": 48000
+ },
+ "moviles": [
+  "corredera",
+  "gatillo",
+  "martillo",
+  "palanca",
+  "retenida",
+  "pieza_cargador",
+  "seguro_empuñadura"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 31.75,
+  "alto": 136.0,
+  "largo": 215.842
+ }
+}

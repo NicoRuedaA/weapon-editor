@@ -1,0 +1,9 @@
+Armas 3D, por Cdevida (https://github.com/Cdevida/personas-3D)
+Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.es)
+
+Puedes usarlas, modificarlas y venderlas, también en juegos comerciales, si citas al autor.
+
+Atrezo para videojuegos: solo exterior, sin mecanismos internos. No son piezas de fabricación ni sirven para imprimir.
+Los nombres y marcas pertenecen a sus dueños; la licencia no los cubre y el proyecto no tiene relación con ellos.
+
+Cada carpeta trae tres niveles de detalle (LOD0, LOD1 y LOD2) en GLB, dos fotos y su Ficha.json, con medidas, piezas móviles y puntos de anclaje.

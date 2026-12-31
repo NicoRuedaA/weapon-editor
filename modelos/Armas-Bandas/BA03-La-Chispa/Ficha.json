@@ -1,0 +1,75 @@
+{
+ "cod": "BA03",
+ "nombre": "La Chispa",
+ "clase": "banda",
+ "pais": "España",
+ "anios": "Actualidad",
+ "quien_la_lleva": "Nerea la Chispa, encargada del dinero del trapicheo",
+ "largo_mm": 317,
+ "alto_mm": 245,
+ "ancho_mm": 48,
+ "peso_g": 1400,
+ "rasgos": [
+  "Diseño propio para Nerea con camisa perforada, miras bajas y cargador adelantado.",
+  "Largo y peso inspirados en la familia TEC-9. Perfil adaptado del icono y resto de cotas estimadas.",
+  "Empuñadura pulida por la palma y rastros de pintura blanca en el costado."
+ ],
+ "materiales": [
+  "Acero negro satinado",
+  "Polímero casi negro de grano grueso"
+ ],
+ "movil": [
+  "Cargador, pomo lateral, gatillo y retén exterior"
+ ],
+ "agarre": "Derecha en el puño e izquierda de apoyo sobre la derecha, sin culata",
+ "diseno_propio": true,
+ "inspiracion": "Intratec TEC-9",
+ "triangulos_totales": {
+  "2": 3581,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "cerrojo",
+  "gatillo",
+  "pieza_cargador",
+  "retén"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 48.832,
+  "alto": 245.965,
+  "largo": 317.75
+ },
+ "pivotes_mm": {
+  "cerrojo": [
+   -15.0,
+   89.0,
+   126.0
+  ],
+  "gatillo": [
+   0.0,
+   53.0,
+   53.0
+  ],
+  "pieza_cargador": [
+   0.0,
+   -5.0,
+   115.0
+  ],
+  "retén": [
+   0.0,
+   24.0,
+   85.0
+  ]
+ }
+}

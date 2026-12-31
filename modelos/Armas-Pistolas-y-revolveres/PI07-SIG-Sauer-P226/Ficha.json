@@ -1,0 +1,53 @@
+{
+ "cod": "PI07",
+ "nombre": "SIG Sauer P226",
+ "clase": "pistola",
+ "pais": "Alemania Occidental",
+ "anios": "1984",
+ "quien_la_lleva": "Escoltas en el juego y tiradores deportivos",
+ "largo_mm": 196,
+ "alto_mm": 140,
+ "ancho_mm": 38.1,
+ "peso_g": 964,
+ "rasgos": [
+  "Corredera alta con aristas superiores biseladas",
+  "Martillo de espolón",
+  "Palancas escalonadas a la izquierda",
+  "Guardamonte con entrante frontal",
+  "Cachas envolventes anchas"
+ ],
+ "materiales": [
+  "Acero negro",
+  "aluminio anodizado",
+  "polímero rugoso"
+ ],
+ "triangulos_totales": {
+  "2": 3196,
+  "1": 10500,
+  "0": 48000
+ },
+ "moviles": [
+  "corredera",
+  "gatillo",
+  "martillo",
+  "palanca",
+  "retenida",
+  "desmontaje",
+  "pieza_cargador"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 38.135,
+  "alto": 139.794,
+  "largo": 195.973
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "cod": "GR11",
+ "nombre": "Carga de película «Cometa» de atrezo",
+ "clase": "granada",
+ "pais": "Ficticio",
+ "anios": "Actualidad ficticia",
+ "quien_la_lleva": "Equipo de atracadores",
+ "largo_mm": 260,
+ "alto_mm": 95,
+ "ancho_mm": 160,
+ "peso_g": 1200,
+ "rasgos": [
+  "Estuche triangular de vértices redondeados",
+  "Cantoneras turquesa y asa morada",
+  "Temporizador ficticio con gajos luminosos sin cifras y estrella central",
+  "Cotas y peso inventados"
+ ],
+ "materiales": [
+  "Espuma pintada con roces blancos",
+  "Plástico translúcido ámbar",
+  "Goma violeta"
+ ],
+ "movil": [
+  "Asa abatible y gajos de luz animados"
+ ],
+ "agarre": "Una mano en el asa y otra bajo la base, apoyo plano en el suelo",
+ "triangulos_totales": {
+  "2": 1460,
+  "1": 3810,
+  "0": 9460
+ },
+ "moviles": [
+  "luz_00",
+  "luz_01",
+  "luz_02",
+  "luz_03",
+  "luz_04",
+  "luz_05",
+  "luz_06",
+  "luz_07",
+  "luz_08",
+  "luz_09",
+  "luz_estrella",
+  "asa"
+ ],
+ "anclas": [
+  "fuerte",
+  "base",
+  "apoyo"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "cod": "PI03",
+ "nombre": "Beretta 92 FS",
+ "clase": "pistola",
+ "pais": "Italia",
+ "anios": "1989",
+ "quien_la_lleva": "Guardia Civil",
+ "largo_mm": 217,
+ "alto_mm": 137,
+ "ancho_mm": 38,
+ "peso_g": 975,
+ "rasgos": [
+  "Corredera abierta por arriba",
+  "Cañón redondo sobresaliente",
+  "Seguro alto a ambos lados",
+  "Cachas abombadas con dos tornillos",
+  "Guardamonte con gancho delantero"
+ ],
+ "materiales": [
+  "Acero negro",
+  "aluminio anodizado",
+  "polímero picado"
+ ],
+ "triangulos_totales": {
+  "2": 2483,
+  "1": 8100,
+  "0": 31498
+ },
+ "moviles": [
+  "corredera",
+  "gatillo",
+  "martillo",
+  "palanca",
+  "pieza_cargador",
+  "retenida"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 35.381,
+  "alto": 135.798,
+  "largo": 216.648
+ }
+}

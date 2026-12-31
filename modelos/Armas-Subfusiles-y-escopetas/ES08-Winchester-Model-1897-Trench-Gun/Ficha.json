@@ -1,0 +1,69 @@
+{
+ "cod": "ES08",
+ "nombre": "Winchester Model 1897 Trench Gun",
+ "clase": "escopeta",
+ "pais": "Estados Unidos",
+ "anios": "1897–1957 (familia Model 1897)",
+ "quien_la_lleva": "Museo militar o coleccionista",
+ "largo_mm": 997,
+ "peso_g": 3600,
+ "rasgos": [
+  "Martillo exterior bien visible",
+  "Escudo perforado sobre el cañón",
+  "Abrazadera delantera con saliente inferior",
+  "Corredera corta anillada de madera",
+  "Culata de peine descendente"
+ ],
+ "materiales": [
+  "Nogal",
+  "Acero pavonado"
+ ],
+ "triangulos_totales": {
+  "2": 3583,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "gatillo",
+  "cerrojo",
+  "martillo",
+  "corredera"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 42.312,
+  "alto": 190.49,
+  "largo": 996.044
+ },
+ "pivotes_mm": {
+  "gatillo": [
+   0.0,
+   -4.0,
+   53.0
+  ],
+  "cerrojo": [
+   0.0,
+   48.0,
+   129.0
+  ],
+  "martillo": [
+   0.0,
+   39.0,
+   86.0
+  ],
+  "corredera": [
+   0.0,
+   20.0,
+   382.0
+  ]
+ }
+}

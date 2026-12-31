@@ -1,0 +1,41 @@
+{
+ "cod": "BL07",
+ "nombre": "Hachuela Brezo",
+ "clase": "blanca",
+ "pais": "España",
+ "quien_la_lleva": "Campistas y personal de jardinería",
+ "largo_mm": 354,
+ "alto_mm": 130,
+ "ancho_mm": 33,
+ "peso_g": 640,
+ "rasgos": [
+  "Cabeza corta en cuña",
+  "Filo curvo claro sobre fondo oscuro",
+  "Cabeza rodeada por el mango",
+  "Zona de agarre naranja",
+  "Talón ganchudo perforado"
+ ],
+ "materiales": [
+  "Acero revestido",
+  "Polímero reforzado con fibra de vidrio",
+  "Elastómero"
+ ],
+ "diseno_propio": true,
+ "triangulos_totales": {
+  "2": 3600,
+  "1": 11500,
+  "0": 28912
+ },
+ "moviles": [],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "punta"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 33.082,
+  "alto": 129.997,
+  "largo": 354.0
+ },
+ "pivotes_mm": {}
+}

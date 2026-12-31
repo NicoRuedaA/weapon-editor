@@ -1,0 +1,50 @@
+{
+ "cod": "PI11",
+ "nombre": "Makárov PM",
+ "clase": "pistola",
+ "pais": "Unión Soviética",
+ "anios": "1949",
+ "quien_la_lleva": "Bandas con armas antiguas del mercado negro en el juego",
+ "largo_mm": 161.5,
+ "ancho_mm": 29.4,
+ "peso_g": 730,
+ "rasgos": [
+  "Morro corto redondeado",
+  "Seguro alto en el lateral izquierdo",
+  "Cacha envolvente rojiza",
+  "Guardamonte profundo de contorno oval",
+  "Anilla lateral en el talón"
+ ],
+ "materiales": [
+  "Acero pavonado",
+  "resina fenólica rojiza"
+ ],
+ "triangulos_totales": {
+  "2": 2550,
+  "1": 8100,
+  "0": 31498
+ },
+ "moviles": [
+  "corredera",
+  "gatillo",
+  "martillo",
+  "palanca",
+  "pieza_cargador",
+  "retenida"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 29.843,
+  "alto": 122.425,
+  "largo": 161.55
+ }
+}

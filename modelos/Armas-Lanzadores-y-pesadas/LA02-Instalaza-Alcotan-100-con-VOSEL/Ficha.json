@@ -1,0 +1,73 @@
+{
+ "cod": "LA02",
+ "nombre": "Instalaza Alcotán-100 con VOSEL",
+ "clase": "lanzador",
+ "pais": "España",
+ "anios": "Desde 1998",
+ "quien_la_lleva": "Infantería del Ejército de Tierra",
+ "largo_mm": 1150,
+ "peso_g": 14000,
+ "rasgos": [
+  "Tubo largo de sección circular",
+  "Aros protectores anchos en los extremos",
+  "Visor lateral voluminoso",
+  "Ocular saliente con copa flexible",
+  "Cuerpo cilíndrico verde oliva"
+ ],
+ "materiales": [
+  "Material compuesto",
+  "Goma negra",
+  "Vidrio óptico",
+  "Metal pintado"
+ ],
+ "triangulos_totales": {
+  "2": 3595,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "pieza_cargador",
+  "visor",
+  "cerrojo",
+  "gatillo"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "hombro",
+  "boca",
+  "humo",
+  "expulsion",
+  "ojo",
+  "correa",
+  "cargador"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 315.5,
+  "alto": 307.0,
+  "largo": 1149.916
+ },
+ "pivotes_mm": {
+  "pieza_cargador": [
+   64.0,
+   16.0,
+   -30.0
+  ],
+  "visor": [
+   84.0,
+   23.0,
+   -31.0
+  ],
+  "cerrojo": [
+   183.0,
+   115.0,
+   -67.0
+  ],
+  "gatillo": [
+   141.0,
+   -12.0,
+   -10.0
+  ]
+ }
+}

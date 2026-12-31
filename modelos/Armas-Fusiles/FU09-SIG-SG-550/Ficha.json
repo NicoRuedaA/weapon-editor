@@ -1,0 +1,84 @@
+{
+ "cod": "FU09",
+ "nombre": "SIG SG 550",
+ "clase": "fusil",
+ "pais": "Suiza",
+ "anios": "1986",
+ "quien_la_lleva": "Coleccionista de armas suizas en el juego",
+ "largo_mm": 1000,
+ "peso_g": 4100,
+ "rasgos": [
+  "Culata triangular verde de esquinas curvas",
+  "Guardamanos largo en dos mitades con ranuras de ventilación",
+  "Bípode recogido bajo el guardamanos",
+  "Cargador translúcido de curva suave",
+  "Alza de tambor sobre base baja"
+ ],
+ "materiales": [
+  "polímero verde grisáceo",
+  "polímero translúcido",
+  "acero con acabado gris",
+  "goma"
+ ],
+ "triangulos_totales": {
+  "2": 3600,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "culata",
+  "cerrojo",
+  "seguro",
+  "gatillo",
+  "pieza_cargador",
+  "bípode_plegado"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa",
+  "apoyo_bipode"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 75.29,
+  "alto": 215.676,
+  "largo": 998.0
+ },
+ "pivotes_mm": {
+  "culata": [
+   18.0,
+   83.0,
+   -17.0
+  ],
+  "cerrojo": [
+   -18.0,
+   99.0,
+   158.0
+  ],
+  "seguro": [
+   -20.0,
+   71.0,
+   29.0
+  ],
+  "gatillo": [
+   0.0,
+   47.0,
+   59.0
+  ],
+  "pieza_cargador": [
+   0.0,
+   59.0,
+   145.0
+  ],
+  "bípode_plegado": [
+   0.0,
+   64.0,
+   504.0
+  ]
+ }
+}

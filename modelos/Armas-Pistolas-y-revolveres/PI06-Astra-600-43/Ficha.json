@@ -1,0 +1,48 @@
+{
+ "cod": "PI06",
+ "nombre": "Astra 600/43",
+ "clase": "pistola",
+ "pais": "España",
+ "anios": "1943",
+ "quien_la_lleva": "Colección de armas históricas españolas",
+ "largo_mm": 205,
+ "peso_g": 1080,
+ "rasgos": [
+  "Parte superior tubular",
+  "Anillo grueso en la boca",
+  "Estrías en la mitad trasera",
+  "Empuñadura casi vertical",
+  "Palanca larga en el dorso"
+ ],
+ "materiales": [
+  "Acero pavonado",
+  "madera cuadriculada"
+ ],
+ "triangulos_totales": {
+  "2": 3196,
+  "1": 10500,
+  "0": 48000
+ },
+ "moviles": [
+  "corredera",
+  "gatillo",
+  "palanca",
+  "seguro_dorsal",
+  "pieza_cargador"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 35.717,
+  "alto": 133.341,
+  "largo": 204.705
+ }
+}

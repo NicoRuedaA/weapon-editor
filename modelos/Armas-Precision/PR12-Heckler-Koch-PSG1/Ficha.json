@@ -1,0 +1,104 @@
+{
+ "cod": "PR12",
+ "nombre": "Heckler & Koch PSG1",
+ "clase": "precision",
+ "pais": "Alemania",
+ "anios": "Década de 1970",
+ "quien_la_lleva": "Unidad policial",
+ "largo_mm": 1230,
+ "ancho_mm": 59,
+ "peso_g": 7200,
+ "rasgos": [
+  "Semiautomático con guardamanos muy ancho y liso",
+  "Carrillera alta, empuñadura de madera con repisa para la palma, cargador corto y visor Hensoldt ZF 6×42"
+ ],
+ "materiales": [
+  "Polímero negro satinado",
+  "madera clara",
+  "acero pavonado"
+ ],
+ "movil": [
+  "Palanca lateral del cerrojo, cargador, carrillera, repisa y cantonera regulables",
+  "Ruedas del visor"
+ ],
+ "agarre": "Derecha en puño anatómico e izquierda en guardamanos ancho. Hombro en cantonera y ojo tras el ocular. Apoyo en la mano delantera",
+ "triangulos_totales": {
+  "2": 3526,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "cantonera",
+  "carrillera",
+  "seguro",
+  "repisa",
+  "gatillo",
+  "pieza_cargador",
+  "cerrojo",
+  "rueda_superior",
+  "rueda_lateral"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "hombro",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa",
+  "ojo"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 86.753,
+  "alto": 301.833,
+  "largo": 1228.699
+ },
+ "pivotes_mm": {
+  "cantonera": [
+   0.0,
+   49.0,
+   -353.0
+  ],
+  "carrillera": [
+   0.0,
+   88.0,
+   -238.0
+  ],
+  "seguro": [
+   23.0,
+   71.0,
+   54.0
+  ],
+  "repisa": [
+   0.0,
+   -51.0,
+   -34.0
+  ],
+  "gatillo": [
+   0.0,
+   48.0,
+   70.0
+  ],
+  "pieza_cargador": [
+   0.0,
+   90.0,
+   181.0
+  ],
+  "cerrojo": [
+   19.0,
+   135.0,
+   426.0
+  ],
+  "rueda_superior": [
+   0.0,
+   209.0,
+   91.0
+  ],
+  "rueda_lateral": [
+   -21.0,
+   188.0,
+   91.0
+  ]
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "cod": "PR02",
+ "nombre": "Remington Model 700 SPS Tactical",
+ "clase": "precision",
+ "pais": "Estados Unidos",
+ "anios": "Desde 1962 (familia Model 700)",
+ "quien_la_lleva": "Tirador deportivo de precisión",
+ "largo_mm": 1010,
+ "peso_g": 3402,
+ "rasgos": [
+  "Cañón grueso sin miras abiertas",
+  "Culata negra de peine recto",
+  "Empuñadura integrada abultada",
+  "Guardamanos ancho de fondo plano",
+  "Maneta de cerrojo curva con pomo ovalado"
+ ],
+ "materiales": [
+  "Acero mate",
+  "Material compuesto negro",
+  "Goma"
+ ],
+ "triangulos_totales": {
+  "2": 3578,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "cerrojo",
+  "seguro",
+  "gatillo",
+  "pieza_cargador",
+  "rueda_superior",
+  "rueda_lateral",
+  "bípode",
+  "pata_izquierda",
+  "pata_derecha"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "hombro",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa",
+  "ojo"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 90.99,
+  "alto": 225.047,
+  "largo": 1010.0
+ },
+ "pivotes_mm": {
+  "cerrojo": [
+   0.0,
+   56.0,
+   103.0
+  ],
+  "seguro": [
+   -16.0,
+   60.0,
+   85.0
+  ],
+  "gatillo": [
+   0.0,
+   11.0,
+   93.0
+  ],
+  "pieza_cargador": [
+   0.0,
+   15.0,
+   219.0
+  ],
+  "rueda_superior": [
+   0.0,
+   124.0,
+   172.0
+  ],
+  "rueda_lateral": [
+   -22.0,
+   102.0,
+   172.0
+  ],
+  "bípode": [
+   0.0,
+   16.0,
+   446.0
+  ],
+  "pata_izquierda": [
+   25.0,
+   1.0,
+   457.0
+  ],
+  "pata_derecha": [
+   -25.0,
+   1.0,
+   457.0
+  ]
+ }
+}

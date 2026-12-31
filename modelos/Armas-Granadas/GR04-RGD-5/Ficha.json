@@ -1,0 +1,37 @@
+{
+ "cod": "GR04",
+ "nombre": "RGD-5",
+ "clase": "granada",
+ "pais": "Unión Soviética",
+ "anios": "1954",
+ "quien_la_lleva": "Mercado negro",
+ "alto_mm": 117,
+ "ancho_mm": 58,
+ "peso_g": 310,
+ "rasgos": [
+  "Huevo liso de extremos redondeados",
+  "Costura ecuatorial en relieve",
+  "Cuello alto plateado y palanca estrecha"
+ ],
+ "materiales": [
+  "Chapa oliva satinada con roces en la costura",
+  "Metal gris"
+ ],
+ "movil": [
+  "Anilla móvil y palanca separable"
+ ],
+ "agarre": "Una mano en la mitad inferior del óvalo, sin apoyo",
+ "triangulos_totales": {
+  "2": 1460,
+  "1": 3810,
+  "0": 9460
+ },
+ "moviles": [
+  "palanca",
+  "anilla"
+ ],
+ "anclas": [
+  "fuerte",
+  "base"
+ ]
+}

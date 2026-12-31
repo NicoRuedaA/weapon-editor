@@ -1,0 +1,92 @@
+{
+ "cod": "AM04",
+ "nombre": "M134 Minigun",
+ "clase": "ametralladora",
+ "pais": "Estados Unidos",
+ "anios": "Década de 1960",
+ "quien_la_lleva": "Tripulación de helicóptero",
+ "largo_mm": 802,
+ "peso_g": 39000,
+ "rasgos": [
+  "Haz de seis tubos con discos de unión",
+  "Cuerpo trasero cilíndrico ancho",
+  "Carenado lateral y doble asa",
+  "Peso sin afuste"
+ ],
+ "materiales": [
+  "Acero grafito pulido en los aros",
+  "Aluminio negro",
+  "Goma estriada"
+ ],
+ "movil": [
+  "Haz giratorio, afuste orientable y conducto flexible"
+ ],
+ "agarre": "Una mano en cada asa trasera, peso sobre el afuste del vehículo",
+ "triangulos_totales": {
+  "2": 3109,
+  "1": 10500,
+  "0": 48000
+ },
+ "moviles": [
+  "cañón",
+  "horquilla",
+  "armazón",
+  "pieza_cargador",
+  "conducto",
+  "gatillo",
+  "cerrojo"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "afuste",
+  "culata",
+  "boca",
+  "correa",
+  "ojo",
+  "expulsion",
+  "cargador"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 373.592,
+  "alto": 411.408,
+  "largo": 801.831
+ },
+ "pivotes_mm": {
+  "cañón": [
+   0.0,
+   -18.0,
+   343.0
+  ],
+  "horquilla": [
+   0.0,
+   -272.0,
+   280.0
+  ],
+  "armazón": [
+   0.0,
+   -42.0,
+   307.0
+  ],
+  "pieza_cargador": [
+   120.0,
+   -57.0,
+   213.0
+  ],
+  "conducto": [
+   191.0,
+   -152.0,
+   213.0
+  ],
+  "gatillo": [
+   0.0,
+   62.0,
+   22.0
+  ],
+  "cerrojo": [
+   -76.0,
+   10.0,
+   185.0
+  ]
+ }
+}

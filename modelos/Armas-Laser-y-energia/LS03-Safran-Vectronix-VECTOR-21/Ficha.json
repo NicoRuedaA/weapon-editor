@@ -1,0 +1,100 @@
+{
+ "cod": "LS03",
+ "nombre": "Safran Vectronix VECTOR 21",
+ "clase": "láser",
+ "pais": "Suiza",
+ "anios": "Siglo XXI",
+ "quien_la_lleva": "Observador militar",
+ "largo_mm": 205,
+ "alto_mm": 82,
+ "ancho_mm": 178,
+ "peso_g": 1700,
+ "rasgos": [
+  "Telémetro binocular de mano con puente ancho, dos oculares de goma y objetivos hundidos en una carcasa verde",
+  "Peso como límite superior, longitud según el folleto de Vectronix"
+ ],
+ "materiales": [
+  "Goma verde oliva",
+  "polímero negro",
+  "vidrio con reflejo violeta"
+ ],
+ "movil": [
+  "Copas oculares, tapas, botones y correa",
+  "Luz de juego en ocular y origen del haz en el centro del objetivo derecho como convención gráfica"
+ ],
+ "agarre": "Manos en los flancos, ojos en ambas copas y apoyo bajo el puente, sin hombro",
+ "triangulos_totales": {
+  "2": 3588,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "copa_derecha",
+  "botón_posterior_derecha",
+  "botón_anterior_derecha",
+  "copa_izquierda",
+  "botón_posterior_izquierda",
+  "botón_anterior_izquierda",
+  "tapa",
+  "correa_cuello"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "puente",
+  "ojo",
+  "ojo_derecho",
+  "ojo_izquierdo",
+  "boca",
+  "salida_haz",
+  "luz",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 194.612,
+  "alto": 178.764,
+  "largo": 261.075
+ },
+ "pivotes_mm": {
+  "copa_derecha": [
+   -33.0,
+   -1.0,
+   -64.0
+  ],
+  "botón_posterior_derecha": [
+   -32.0,
+   37.0,
+   -7.0
+  ],
+  "botón_anterior_derecha": [
+   -32.0,
+   37.0,
+   20.0
+  ],
+  "copa_izquierda": [
+   33.0,
+   -1.0,
+   -64.0
+  ],
+  "botón_posterior_izquierda": [
+   32.0,
+   37.0,
+   -7.0
+  ],
+  "botón_anterior_izquierda": [
+   32.0,
+   37.0,
+   20.0
+  ],
+  "tapa": [
+   0.0,
+   32.0,
+   -22.0
+  ],
+  "correa_cuello": [
+   0.0,
+   -24.0,
+   -28.0
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "cod": "PI08",
+ "nombre": "CZ 75 B",
+ "clase": "pistola",
+ "pais": "Chequia",
+ "anios": "1993",
+ "quien_la_lleva": "Tiradores de club",
+ "largo_mm": 206,
+ "alto_mm": 138,
+ "ancho_mm": 35,
+ "peso_g": 1000,
+ "rasgos": [
+  "Corredera baja entre los costados del armazón",
+  "Cola posterior elevada",
+  "Martillo anular",
+  "Guardamonte cuadrado estriado",
+  "Cachas con un tornillo inferior"
+ ],
+ "materiales": [
+  "Acero revestido de negro",
+  "polímero negro"
+ ],
+ "triangulos_totales": {
+  "2": 2548,
+  "1": 8100,
+  "0": 31500
+ },
+ "moviles": [
+  "corredera",
+  "gatillo",
+  "martillo",
+  "palanca",
+  "pieza_cargador",
+  "retenida"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 35.289,
+  "alto": 137.031,
+  "largo": 205.579
+ }
+}

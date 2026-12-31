@@ -1,0 +1,66 @@
+{
+ "cod": "LA05",
+ "nombre": "M20 Super Bazooka",
+ "clase": "lanzador",
+ "pais": "Estados Unidos",
+ "anios": "1950",
+ "quien_la_lleva": "Colección militar",
+ "largo_mm": 1550,
+ "peso_g": 6500,
+ "rasgos": [
+  "Tubo muy largo y uniforme",
+  "Collar central prominente",
+  "Apoyo de hombro triangular calado y pequeño visor lateral"
+ ],
+ "materiales": [
+  "Metal verde oliva desconchado en el collar",
+  "Baquelita oscura"
+ ],
+ "movil": [
+  "Mitad delantera separable, mira y gatillo"
+ ],
+ "agarre": "Derecha en la empuñadura, izquierda bajo el tubo y apoyo triangular al hombro",
+ "triangulos_totales": {
+  "2": 3598,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "mitad_delantera",
+  "gatillo",
+  "mira"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "hombro",
+  "boca",
+  "humo",
+  "expulsion",
+  "ojo",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 191.528,
+  "alto": 335.18,
+  "largo": 1550.0
+ },
+ "pivotes_mm": {
+  "mitad_delantera": [
+   0.0,
+   120.0,
+   71.0
+  ],
+  "gatillo": [
+   0.0,
+   61.0,
+   39.0
+  ],
+  "mira": [
+   53.0,
+   91.0,
+   -81.0
+  ]
+ }
+}

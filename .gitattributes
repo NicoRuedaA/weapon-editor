@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.jpg binary
+# Los originales se guardan byte a byte, sin tocar ni los finales de línea.
+modelos/** -text linguist-vendored

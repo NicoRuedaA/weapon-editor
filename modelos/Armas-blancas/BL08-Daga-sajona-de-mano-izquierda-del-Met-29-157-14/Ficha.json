@@ -1,0 +1,40 @@
+{
+ "cod": "BL08",
+ "nombre": "Daga sajona de mano izquierda del Met 29.157.14",
+ "clase": "blanca",
+ "pais": "Alemania",
+ "anios": "Hacia 1580",
+ "quien_la_lleva": "Exposición de esgrima histórica",
+ "largo_mm": 406,
+ "ancho_mm": 105,
+ "peso_g": 301,
+ "rasgos": [
+  "Hoja de doble filo",
+  "Recazo acanalado",
+  "Gavilanes curvos dorados",
+  "Anillo lateral",
+  "Pomo helicoidal"
+ ],
+ "materiales": [
+  "Acero",
+  "oro",
+  "alambre de cobre",
+  "madera"
+ ],
+ "triangulos_totales": {
+  "2": 3579,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [],
+ "anclas": [
+  "fuerte",
+  "punta"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 42.194,
+  "alto": 105.051,
+  "largo": 405.985
+ },
+ "pivotes_mm": {}
+}

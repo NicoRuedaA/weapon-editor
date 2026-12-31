@@ -1,0 +1,79 @@
+{
+ "cod": "LA14",
+ "nombre": "Milkor MGL",
+ "clase": "lanzador",
+ "pais": "Sudáfrica",
+ "anios": "1983",
+ "quien_la_lleva": "Unidad de intervención",
+ "largo_mm": 778,
+ "peso_g": 5300,
+ "rasgos": [
+  "Tambor de gran diámetro con canales longitudinales",
+  "Puente superior y visor compacto",
+  "Culata de armazón abierto extendida",
+  "Puño vertical delantero"
+ ],
+ "materiales": [
+  "Metal negro satinado con roces circulares",
+  "Polímero negro rugoso"
+ ],
+ "movil": [
+  "Tambor giratorio, bastidor basculante y culata plegable"
+ ],
+ "agarre": "Derecha en la empuñadura trasera, izquierda en la vertical y culata al hombro",
+ "triangulos_totales": {
+  "2": 3164,
+  "1": 10500,
+  "0": 48000
+ },
+ "moviles": [
+  "pieza_cargador",
+  "bastidor",
+  "culata",
+  "gatillo",
+  "cerrojo"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "hombro",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 150.519,
+  "alto": 266.148,
+  "largo": 778.424
+ },
+ "pivotes_mm": {
+  "pieza_cargador": [
+   0.0,
+   40.15,
+   155.6
+  ],
+  "bastidor": [
+   0.0,
+   127.16,
+   60.23
+  ],
+  "culata": [
+   0.0,
+   125.48,
+   48.52
+  ],
+  "gatillo": [
+   0.0,
+   43.5,
+   69.43
+  ],
+  "cerrojo": [
+   -19.24,
+   57.72,
+   31.79
+  ]
+ }
+}

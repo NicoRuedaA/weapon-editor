@@ -1,0 +1,37 @@
+{
+ "cod": "GR02",
+ "nombre": "Mk 2 de piña",
+ "clase": "granada",
+ "pais": "Estados Unidos",
+ "anios": "1918",
+ "quien_la_lleva": "Colección militar",
+ "alto_mm": 110,
+ "ancho_mm": 58,
+ "peso_g": 600,
+ "rasgos": [
+  "Óvalo estrecho con base aplanada",
+  "Tacos rectangulares en filas marcadas",
+  "Cuello cónico y palanca larga"
+ ],
+ "materiales": [
+  "Metal fundido de grano grueso",
+  "Pintura verde gastada en los relieves"
+ ],
+ "movil": [
+  "Anilla y palanca articuladas"
+ ],
+ "agarre": "Una mano sobre la zona estriada, sin apoyo",
+ "triangulos_totales": {
+  "2": 1460,
+  "1": 3810,
+  "0": 9460
+ },
+ "moviles": [
+  "palanca",
+  "anilla"
+ ],
+ "anclas": [
+  "fuerte",
+  "base"
+ ]
+}

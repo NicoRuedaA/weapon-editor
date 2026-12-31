@@ -1,0 +1,49 @@
+{
+ "cod": "ES06",
+ "nombre": "Ignacio Ugartechea modelo 2000",
+ "clase": "escopeta",
+ "pais": "España",
+ "quien_la_lleva": "Cazador con una paralela familiar de Eibar",
+ "largo_mm": 1135,
+ "rasgos": [
+  "Cañones yuxtapuestos",
+  "Pletinas laterales largas de borde curvo",
+  "Dos gatillos dentro del mismo arco",
+  "Culata inglesa de muñeca recta",
+  "Guardamanos fino de nogal"
+ ],
+ "materiales": [
+  "Nogal europeo al aceite",
+  "Acero pavonado",
+  "Acero gris grabado"
+ ],
+ "triangulos_totales": {
+  "2": 4300,
+  "1": 12698,
+  "0": 48000
+ },
+ "moviles": [
+  "báscula",
+  "guardamanos",
+  "pieza_cargador",
+  "cerrojo",
+  "gatillo",
+  "gatillo_trasero",
+  "seguro"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 48.967,
+  "alto": 177.428,
+  "largo": 1135.002
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "cod": "FU02",
+ "nombre": "Kaláshnikov AKM",
+ "clase": "fusil",
+ "pais": "Unión Soviética",
+ "anios": "1959–1977",
+ "quien_la_lleva": "Banda de ficción con armas del mercado negro",
+ "largo_mm": 880,
+ "peso_g": 3300,
+ "rasgos": [
+  "Culata fija de madera laminada",
+  "Guardamanos inferior abombado",
+  "Cargador de acero con curva pronunciada",
+  "Hendidura oval sobre el cargador",
+  "Terminal de cañón con corte oblicuo"
+ ],
+ "materiales": [
+  "madera laminada barnizada",
+  "acero pintado de negro",
+  "resina fenólica marrón"
+ ],
+ "triangulos_totales": {
+  "2": 4298,
+  "1": 12700,
+  "0": 48000
+ },
+ "moviles": [
+  "gatillo",
+  "cerrojo",
+  "seguro",
+  "pieza_cargador"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 55.873,
+  "alto": 246.489,
+  "largo": 879.752
+ }
+}

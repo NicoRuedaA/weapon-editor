@@ -1,0 +1,111 @@
+{
+ "cod": "AM05",
+ "nombre": "LAG 40 sobre trípode",
+ "clase": "ametralladora",
+ "pais": "España",
+ "anios": "Década de 1980",
+ "quien_la_lleva": "Infantería de Marina",
+ "largo_mm": 966,
+ "peso_g": 34000,
+ "rasgos": [
+  "Cajón alto de tapa plana",
+  "Tubo corto y grueso",
+  "Asas posteriores y trípode de patas desiguales",
+  "Cotas y peso del cuerpo sin trípode"
+ ],
+ "materiales": [
+  "Metal negro satinado",
+  "Pintura verde desgastada en las patas",
+  "Puños negros"
+ ],
+ "movil": [
+  "Tapa superior articulada, cuna orientable y patas plegables"
+ ],
+ "agarre": "Una mano en cada empuñadura posterior, trípode al suelo",
+ "triangulos_totales": {
+  "2": 3040,
+  "1": 10500,
+  "0": 48000
+ },
+ "moviles": [
+  "cuna",
+  "armazón",
+  "tapa",
+  "pieza_cargador",
+  "cerrojo",
+  "gatillo",
+  "trípode",
+  "pata_1",
+  "pata_2",
+  "pata_3"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "ojo",
+  "culata",
+  "afuste",
+  "suelo",
+  "correa",
+  "cargador",
+  "boca",
+  "expulsion"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 1276.0,
+  "alto": 648.953,
+  "largo": 1398.0
+ },
+ "pivotes_mm": {
+  "cuna": [
+   0.0,
+   -134.0,
+   428.0
+  ],
+  "armazón": [
+   0.0,
+   -50.0,
+   434.0
+  ],
+  "tapa": [
+   0.0,
+   93.0,
+   507.0
+  ],
+  "pieza_cargador": [
+   99.0,
+   -18.0,
+   430.0
+  ],
+  "cerrojo": [
+   60.0,
+   -30.0,
+   143.0
+  ],
+  "gatillo": [
+   0.0,
+   57.0,
+   16.0
+  ],
+  "trípode": [
+   0.0,
+   -516.0,
+   428.0
+  ],
+  "pata_1": [
+   57.0,
+   -171.0,
+   454.0
+  ],
+  "pata_2": [
+   -57.0,
+   -171.0,
+   454.0
+  ],
+  "pata_3": [
+   0.0,
+   -171.0,
+   366.0
+  ]
+ }
+}

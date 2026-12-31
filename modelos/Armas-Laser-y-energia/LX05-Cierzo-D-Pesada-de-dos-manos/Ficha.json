@@ -1,0 +1,76 @@
+{
+ "cod": "LX05",
+ "nombre": "Cierzo D · Pesada de dos manos",
+ "clase": "energía",
+ "pais": "España",
+ "anios": "Actualidad ficticia",
+ "quien_la_lleva": "Personal de la empresa ficticia Óptica del Jalón",
+ "largo_mm": 932,
+ "alto_mm": 358,
+ "ancho_mm": 154,
+ "peso_g": 11200,
+ "rasgos": [
+  "Una gran asa de puente deja un hueco rectangular sobre el cuerpo",
+  "Depósito de energía bajo dos correas, detrás del disipador",
+  "La parte trasera acaba en un tope de goma ancho",
+  "El frontal parece un tambor corto, ceñido por aros de acero y rodeado de aletas profundas",
+  "Tres rendijas ámbar en una placa de color salvia",
+  "El cable ocre cuelga en una curva corta",
+  "Los cantos pierden pintura y el polímero de las presas presenta brillos grasos",
+  "El disco blanco del frente queda dentro de una corona negra."
+ ],
+ "materiales": [
+  "Aluminio gris oliva",
+  "polímero negro gastado",
+  "acero satinado",
+  "goma"
+ ],
+ "movil": [
+  "Gatillo, asa superior y depósito",
+  "Tres rendijas ámbar y origen del haz"
+ ],
+ "agarre": "A la cadera, mano fuerte en el puño trasero e izquierda sobre el asa",
+ "triangulos_totales": {
+  "2": 3511,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "asa",
+  "gatillo",
+  "pieza_cargador"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "boca",
+  "salida_haz",
+  "ojo",
+  "hombro",
+  "culata",
+  "base",
+  "cargador"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 153.945,
+  "alto": 357.938,
+  "largo": 931.975
+ },
+ "pivotes_mm": {
+  "asa": [
+   0.0,
+   187.0,
+   164.0
+  ],
+  "gatillo": [
+   0.0,
+   54.0,
+   66.0
+  ],
+  "pieza_cargador": [
+   0.0,
+   60.0,
+   295.0
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "cod": "PI14",
+ "nombre": "Ruger Mark IV Target 40103",
+ "clase": "pistola",
+ "pais": "Estados Unidos",
+ "anios": "2016 (serie Mark IV)",
+ "quien_la_lleva": "Tiradores de precisión de club",
+ "largo_mm": 247.65,
+ "alto_mm": 139.7,
+ "ancho_mm": 30.48,
+ "peso_g": 1213,
+ "rasgos": [
+  "Cañón cilíndrico grueso",
+  "Cuerpo tubular continuo",
+  "Orejas estriadas en el extremo posterior",
+  "Alza regulable elevada",
+  "Cachas negras con medallón circular"
+ ],
+ "materiales": [
+  "Acero inoxidable satinado",
+  "Polímero negro picado",
+  "Medallón liso"
+ ],
+ "triangulos_totales": {
+  "2": 3200,
+  "1": 10500,
+  "0": 48000
+ },
+ "moviles": [
+  "corredera",
+  "gatillo",
+  "palanca",
+  "retenida",
+  "pieza_cargador"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 30.888,
+  "alto": 137.51,
+  "largo": 248.071
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "cod": "PI05",
+ "nombre": "Star BM",
+ "clase": "pistola",
+ "pais": "España",
+ "anios": "Desde 1971 (inicio de producción)",
+ "quien_la_lleva": "Guardia Civil en escenas de época y coleccionistas",
+ "largo_mm": 182,
+ "peso_g": 965,
+ "rasgos": [
+  "Corredera corta de lomo curvo",
+  "Martillo exterior perforado",
+  "Guardamonte ovalado",
+  "Cachas oscuras con dos tornillos",
+  "Dorso metálico continuo sin palanca"
+ ],
+ "materiales": [
+  "Acero pavonado",
+  "plástico negro picado"
+ ],
+ "triangulos_totales": {
+  "2": 3184,
+  "1": 10500,
+  "0": 48000
+ },
+ "moviles": [
+  "corredera",
+  "gatillo",
+  "martillo",
+  "palanca",
+  "pieza_cargador",
+  "retenida"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 31.27,
+  "alto": 130.081,
+  "largo": 182.202
+ }
+}

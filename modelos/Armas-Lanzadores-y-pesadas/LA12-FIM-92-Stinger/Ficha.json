@@ -1,0 +1,87 @@
+{
+ "cod": "LA12",
+ "nombre": "FIM-92 Stinger",
+ "clase": "lanzador",
+ "pais": "Estados Unidos",
+ "anios": "1981",
+ "quien_la_lleva": "Defensa aérea del cuartel",
+ "largo_mm": 1530,
+ "peso_g": 15700,
+ "rasgos": [
+  "Tubo largo y delgado",
+  "Marco de mira con retícula circular",
+  "Bloque inferior en escalón y antena en arco",
+  "Largo de referencia del misil, pendiente la envolvente del tubo"
+ ],
+ "materiales": [
+  "Metal oliva satinado",
+  "Plástico negro con roces en las esquinas",
+  "Vidrio"
+ ],
+ "movil": [
+  "Marco de mira y antena abatibles, bandolera flexible"
+ ],
+ "agarre": "Derecha en el puño inferior, izquierda bajo el bloque delantero y tubo al hombro",
+ "triangulos_totales": {
+  "2": 3178,
+  "1": 10500,
+  "0": 48000
+ },
+ "moviles": [
+  "antena",
+  "visor",
+  "cerrojo",
+  "gatillo",
+  "pieza_cargador",
+  "lona"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "hombro",
+  "culata",
+  "ojo",
+  "boca",
+  "humo",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 162.0,
+  "alto": 404.182,
+  "largo": 1530.0
+ },
+ "pivotes_mm": {
+  "antena": [
+   -50.73,
+   178.36,
+   245.45
+  ],
+  "visor": [
+   73.64,
+   163.64,
+   27.82
+  ],
+  "cerrojo": [
+   52.36,
+   168.55,
+   -68.73
+  ],
+  "gatillo": [
+   0.0,
+   45.82,
+   6.55
+  ],
+  "pieza_cargador": [
+   0.0,
+   52.36,
+   132.55
+  ],
+  "lona": [
+   -31.09,
+   94.91,
+   -86.73
+  ]
+ }
+}

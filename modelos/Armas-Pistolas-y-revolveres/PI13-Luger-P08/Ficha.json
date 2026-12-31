@@ -1,0 +1,50 @@
+{
+ "cod": "PI13",
+ "nombre": "Luger P08",
+ "clase": "pistola",
+ "pais": "Alemania",
+ "anios": "1908",
+ "quien_la_lleva": "Museo y coleccionistas",
+ "largo_mm": 222,
+ "peso_g": 871,
+ "rasgos": [
+  "Empuñadura muy inclinada",
+  "Discos estriados junto al alza",
+  "Cañón fino de base cónica",
+  "Puente alto tras el cañón",
+  "Guardamonte ovalado bajo el cuerpo"
+ ],
+ "materiales": [
+  "Acero pavonado",
+  "madera picada",
+  "acero de tono pajizo"
+ ],
+ "triangulos_totales": {
+  "2": 3198,
+  "1": 10500,
+  "0": 48000
+ },
+ "moviles": [
+  "corredera",
+  "rodilla",
+  "gatillo",
+  "palanca",
+  "retenida",
+  "pieza_cargador"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 32.33,
+  "alto": 134.179,
+  "largo": 221.477
+ }
+}

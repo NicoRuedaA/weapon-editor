@@ -1,0 +1,88 @@
+{
+ "cod": "BA05",
+ "nombre": "AKS-74U",
+ "clase": "banda",
+ "pais": "Unión Soviética",
+ "anios": "1979",
+ "quien_la_lleva": "Iván el Ruso, escolta del dueño de la discoteca",
+ "largo_mm": 730,
+ "alto_mm": 255,
+ "ancho_mm": 70,
+ "peso_g": 2700,
+ "rasgos": [
+  "Culata triangular calada de pliegue lateral, guardamanos muy corto y boca acampanada",
+  "Largo con culata abierta. Alto y ancho estimados.",
+  "Cargador color teja con rayas oblicuas. En la parte alta de la culata asoma la trama de una cinta negra gastada."
+ ],
+ "materiales": [
+  "Acero negro satinado",
+  "Madera laminada de tono castaño",
+  "Polímero rojizo jaspeado",
+  "Cinta textil negra"
+ ],
+ "movil": [
+  "Culata de giro lateral",
+  "Cargador, palanca lateral, seguro, alza y gatillo"
+ ],
+ "agarre": "Derecha en el puño, izquierda bajo el guardamanos y culata abierta al hombro",
+ "triangulos_totales": {
+  "2": 3484,
+  "1": 11500,
+  "0": 47998
+ },
+ "moviles": [
+  "culata",
+  "cerrojo",
+  "seguro",
+  "gatillo",
+  "pieza_cargador",
+  "alza"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 73.188,
+  "alto": 268.303,
+  "largo": 729.69
+ },
+ "pivotes_mm": {
+  "culata": [
+   18.0,
+   75.0,
+   -37.0
+  ],
+  "cerrojo": [
+   -18.0,
+   102.0,
+   165.0
+  ],
+  "seguro": [
+   -18.0,
+   83.0,
+   27.0
+  ],
+  "gatillo": [
+   0.0,
+   57.0,
+   57.0
+  ],
+  "pieza_cargador": [
+   0.0,
+   58.0,
+   147.0
+  ],
+  "alza": [
+   0.0,
+   134.0,
+   137.0
+  ]
+ }
+}

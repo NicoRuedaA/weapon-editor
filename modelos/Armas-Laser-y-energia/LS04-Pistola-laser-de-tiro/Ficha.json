@@ -1,0 +1,83 @@
+{
+ "cod": "LS04",
+ "nombre": "Pistola láser de tiro",
+ "clase": "láser",
+ "pais": "Sin identificar",
+ "anios": "Sin confirmar",
+ "quien_la_lleva": "Deportista de pentatlón",
+ "largo_mm": 340,
+ "rasgos": [
+  "Carcasa deportiva marfil con chaflanes",
+  "Rejilla a la izquierda",
+  "Emisor cilíndrico negro escalonado",
+  "Talón oscuro inclinado"
+ ],
+ "materiales": [
+  "Polímero marfil",
+  "Metal satinado negro",
+  "Goma"
+ ],
+ "movil": [
+  "Gatillo, palanca superior y miras",
+  "Destello de juego en el centro del frontal, origen del haz"
+ ],
+ "agarre": "Mano fuerte en la cacha y ojo tras el alza",
+ "triangulos_totales": {
+  "2": 3600,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "palanca",
+  "alza",
+  "mira_delantera",
+  "pieza_cargador",
+  "gatillo",
+  "seguro"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "boca",
+  "salida_haz",
+  "ojo",
+  "cargador"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 51.852,
+  "alto": 155.21,
+  "largo": 340.001
+ },
+ "pivotes_mm": {
+  "palanca": [
+   0.0,
+   85.0,
+   -20.0
+  ],
+  "alza": [
+   0.0,
+   98.0,
+   -34.0
+  ],
+  "mira_delantera": [
+   0.0,
+   99.0,
+   142.0
+  ],
+  "pieza_cargador": [
+   0.0,
+   -33.0,
+   -2.0
+  ],
+  "gatillo": [
+   0.0,
+   48.0,
+   45.0
+  ],
+  "seguro": [
+   -19.0,
+   55.0,
+   50.0
+  ]
+ }
+}

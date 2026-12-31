@@ -1,0 +1,93 @@
+{
+ "cod": "LF01",
+ "nombre": "Lanzallamas de mochila M2",
+ "clase": "lanzallamas",
+ "pais": "Estados Unidos",
+ "anios": "1944",
+ "quien_la_lleva": "Museo de la Segunda Guerra Mundial",
+ "largo_mm": 635,
+ "alto_mm": 749,
+ "ancho_mm": 940,
+ "peso_g": 19500,
+ "rasgos": [
+  "Dos cilindros altos paralelos y otro menor centrado",
+  "Bastidor de mochila y correas anchas",
+  "Manguera curva y lanza de dos puños",
+  "Envolvente de exposición del Smithsonian, con el fondo como largo, y peso en vacío"
+ ],
+ "materiales": [
+  "Acero oliva desconchado en los aros",
+  "Lona parda con pliegues",
+  "Caucho negro"
+ ],
+ "movil": [
+  "Manguera flexible, tirantes deformables y lanza independiente"
+ ],
+ "agarre": "Mochila sobre ambos hombros, derecha en el puño trasero e izquierda en el delantero",
+ "triangulos_totales": {
+  "2": 3082,
+  "1": 10500,
+  "0": 48000
+ },
+ "moviles": [
+  "mochila",
+  "lanza",
+  "manguera",
+  "gatillo",
+  "palanca",
+  "tirante_derecho",
+  "tirante_izquierdo"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "espalda",
+  "hombro",
+  "hombro_izquierdo",
+  "correa",
+  "boca",
+  "suelo"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 479.682,
+  "alto": 597.183,
+  "largo": 1288.944
+ },
+ "pivotes_mm": {
+  "mochila": [
+   142.0,
+   55.0,
+   -453.0
+  ],
+  "lanza": [
+   -24.0,
+   0.0,
+   0.0
+  ],
+  "manguera": [
+   -71.0,
+   -172.0,
+   -252.0
+  ],
+  "gatillo": [
+   -24.0,
+   67.0,
+   40.0
+  ],
+  "palanca": [
+   -24.0,
+   67.0,
+   382.0
+  ],
+  "tirante_derecho": [
+   125.0,
+   271.0,
+   -573.0
+  ],
+  "tirante_izquierdo": [
+   125.0,
+   271.0,
+   -335.0
+  ]
+ }
+}

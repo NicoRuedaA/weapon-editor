@@ -1,0 +1,55 @@
+{
+ "cod": "BL02",
+ "nombre": "Opinel n.º 8 Inox 123080",
+ "clase": "blanca",
+ "pais": "Francia",
+ "quien_la_lleva": "Excursionistas y cazadores",
+ "largo_mm": 192,
+ "peso_g": 42,
+ "rasgos": [
+  "Hoja de punta yatagán",
+  "Uñero largo",
+  "Virola giratoria brillante",
+  "Mango de madera de sección redondeada",
+  "Extremo en cola de pez"
+ ],
+ "materiales": [
+  "Acero inoxidable",
+  "Haya barnizada"
+ ],
+ "movil": [
+  "Hoja plegable con punta hija",
+  "Virola giratoria"
+ ],
+ "triangulos_totales": {
+  "2": 3600,
+  "1": 11500,
+  "0": 24372
+ },
+ "moviles": [
+  "hoja",
+  "virola"
+ ],
+ "anclas": [
+  "fuerte",
+  "pivote",
+  "punta"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 21.208,
+  "alto": 27.323,
+  "largo": 191.574
+ },
+ "pivotes_mm": {
+  "hoja": [
+   0.0,
+   0.0,
+   51.7
+  ],
+  "virola": [
+   0.0,
+   0.0,
+   51.7
+  ]
+ }
+}

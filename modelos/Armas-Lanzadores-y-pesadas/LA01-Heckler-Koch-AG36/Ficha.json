@@ -1,0 +1,77 @@
+{
+ "cod": "LA01",
+ "nombre": "Heckler & Koch AG36",
+ "clase": "lanzador",
+ "pais": "Alemania",
+ "anios": "Principios de los años 2000",
+ "quien_la_lleva": "Infantería del Ejército de Tierra con G36",
+ "largo_mm": 348,
+ "alto_mm": 205,
+ "ancho_mm": 89,
+ "peso_g": 1500,
+ "rasgos": [
+  "Guardamanos integrado en la parte superior",
+  "Tubo corto bajo el fusil",
+  "Pistolete vertical",
+  "Guardamonte amplio de vértices redondeados",
+  "Alza lateral de escalera"
+ ],
+ "materiales": [
+  "Polímero negro",
+  "Metal mate"
+ ],
+ "triangulos_totales": {
+  "2": 3592,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "seguro",
+  "gatillo",
+  "cerrojo",
+  "alza",
+  "tubo"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "montaje_G36",
+  "boca",
+  "cargador",
+  "expulsion",
+  "ojo",
+  "correa"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 85.5,
+  "alto": 204.119,
+  "largo": 347.489
+ },
+ "pivotes_mm": {
+  "seguro": [
+   0.0,
+   71.0,
+   -31.0
+  ],
+  "gatillo": [
+   0.0,
+   38.0,
+   35.0
+  ],
+  "cerrojo": [
+   32.0,
+   103.0,
+   107.0
+  ],
+  "alza": [
+   35.0,
+   127.0,
+   42.0
+  ],
+  "tubo": [
+   25.0,
+   69.0,
+   231.0
+  ]
+ }
+}

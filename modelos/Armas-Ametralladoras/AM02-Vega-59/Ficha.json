@@ -1,0 +1,82 @@
+{
+ "cod": "AM02",
+ "nombre": "Vega 59",
+ "clase": "ametralladora",
+ "pais": "Alemania Occidental",
+ "anios": "1959",
+ "quien_la_lleva": "Ejército de Tierra, recreación de material de apoyo",
+ "largo_mm": 1225,
+ "peso_g": 11500,
+ "rasgos": [
+  "Camisa larga con ventanas ovales",
+  "Culata corta en forma de cola de pez",
+  "Cono ensanchado en la boca",
+  "Bípode cerca del extremo delantero",
+  "Tapa alta y ancha sobre la empuñadura"
+ ],
+ "materiales": [
+  "acero fosfatado",
+  "polímero negro"
+ ],
+ "triangulos_totales": {
+  "2": 3582,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "cerrojo",
+  "tapa",
+  "seguro",
+  "gatillo",
+  "pieza_cargador",
+  "bípode_plegado"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "ojo",
+  "boca",
+  "expulsion",
+  "correa",
+  "cargador",
+  "apoyo_bipode"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 339.0,
+  "alto": 350.483,
+  "largo": 1225.0
+ },
+ "pivotes_mm": {
+  "cerrojo": [
+   -34.0,
+   105.0,
+   168.0
+  ],
+  "tapa": [
+   0.0,
+   140.0,
+   205.0
+  ],
+  "seguro": [
+   22.0,
+   54.0,
+   23.0
+  ],
+  "gatillo": [
+   0.0,
+   52.0,
+   70.0
+  ],
+  "pieza_cargador": [
+   34.0,
+   113.0,
+   167.0
+  ],
+  "bípode_plegado": [
+   0.0,
+   71.0,
+   716.0
+  ]
+ }
+}

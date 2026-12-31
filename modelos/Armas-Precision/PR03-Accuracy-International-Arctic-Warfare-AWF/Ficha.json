@@ -1,0 +1,126 @@
+{
+ "cod": "PR03",
+ "nombre": "Accuracy International Arctic Warfare AWF (culata abierta)",
+ "clase": "precision",
+ "pais": "Reino Unido",
+ "anios": "1988–2013 (familia AW)",
+ "quien_la_lleva": "Tirador del Ejército de Tierra en el juego, inspirado en la familia AW de dotación",
+ "largo_mm": 1180,
+ "peso_g": 6600,
+ "rasgos": [
+  "Hueco ovalado para el pulgar",
+  "Bisagra delante de la culata",
+  "Carrillera elevada",
+  "Cargador rectangular saliente",
+  "Bípode en el extremo del guardamanos"
+ ],
+ "materiales": [
+  "Polímero verde oliva",
+  "Acero mate",
+  "Aluminio",
+  "Goma negra"
+ ],
+ "triangulos_totales": {
+  "2": 3589,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "culata",
+  "carrillera",
+  "gatillo",
+  "pieza_cargador",
+  "cerrojo",
+  "seguro",
+  "tapa_ocular",
+  "tapa_objetivo",
+  "rueda_superior",
+  "rueda_lateral",
+  "bípode",
+  "pata_izquierda",
+  "pata_derecha"
+ ],
+ "anclas": [
+  "fuerte",
+  "apoyo",
+  "culata",
+  "hombro",
+  "boca",
+  "expulsion",
+  "cargador",
+  "correa",
+  "ojo"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 345.0,
+  "alto": 414.511,
+  "largo": 1180.0
+ },
+ "pivotes_mm": {
+  "culata": [
+   0.0,
+   75.0,
+   -26.0
+  ],
+  "carrillera": [
+   0.0,
+   81.0,
+   -172.0
+  ],
+  "gatillo": [
+   0.0,
+   43.0,
+   75.0
+  ],
+  "pieza_cargador": [
+   0.0,
+   37.0,
+   180.0
+  ],
+  "cerrojo": [
+   0.0,
+   99.0,
+   91.0
+  ],
+  "seguro": [
+   0.0,
+   97.0,
+   50.0
+  ],
+  "tapa_ocular": [
+   0.0,
+   191.0,
+   19.0
+  ],
+  "tapa_objetivo": [
+   0.0,
+   198.0,
+   392.0
+  ],
+  "rueda_superior": [
+   0.0,
+   192.0,
+   212.0
+  ],
+  "rueda_lateral": [
+   -25.0,
+   167.0,
+   212.0
+  ],
+  "bípode": [
+   0.0,
+   76.0,
+   520.0
+  ],
+  "pata_izquierda": [
+   30.0,
+   46.0,
+   526.0
+  ],
+  "pata_derecha": [
+   -30.0,
+   46.0,
+   526.0
+  ]
+ }
+}

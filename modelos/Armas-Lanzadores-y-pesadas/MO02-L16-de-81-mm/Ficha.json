@@ -1,0 +1,88 @@
+{
+ "cod": "MO02",
+ "nombre": "L16 de 81 mm",
+ "clase": "mortero",
+ "pais": "Reino Unido y Canadá",
+ "anios": "1965",
+ "quien_la_lleva": "Unidad de apoyo",
+ "peso_g": 35300,
+ "rasgos": [
+  "Tubo largo con franja de aletas",
+  "Bípode asimétrico con ruedas de mano",
+  "Placa circular grande",
+  "Longitud referida al tubo"
+ ],
+ "materiales": [
+  "Metal verde apagado",
+  "Acero gris en los bordes",
+  "Barro seco en la placa"
+ ],
+ "movil": [
+  "Bípode plegable, manivelas giratorias y visor lateral móvil"
+ ],
+ "agarre": "Una mano en el travesaño y otra en el tubo, apoyo en placa y bípode",
+ "triangulos_totales": {
+  "2": 3508,
+  "1": 11500,
+  "0": 48000
+ },
+ "moviles": [
+  "rueda_lateral",
+  "bípode",
+  "rueda_inclinación",
+  "pata_derecha",
+  "rueda_elevación",
+  "pata_izquierda",
+  "cincha"
+ ],
+ "anclas": [
+  "suelo",
+  "boca",
+  "fuerte",
+  "apoyo",
+  "ojo",
+  "culata"
+ ],
+ "medidas_glb_mm": {
+  "ancho": 937.563,
+  "alto": 1295.237,
+  "largo": 967.583
+ },
+ "pivotes_mm": {
+  "rueda_lateral": [
+   -194.0,
+   664.0,
+   280.0
+  ],
+  "bípode": [
+   0.0,
+   645.0,
+   285.0
+  ],
+  "rueda_inclinación": [
+   1.0,
+   536.0,
+   316.0
+  ],
+  "pata_derecha": [
+   200.0,
+   574.0,
+   355.0
+  ],
+  "rueda_elevación": [
+   292.0,
+   275.0,
+   370.0
+  ],
+  "pata_izquierda": [
+   163.0,
+   268.0,
+   370.0
+  ],
+  "cincha": [
+   -97.0,
+   164.0,
+   465.0
+  ]
+ }
+}
